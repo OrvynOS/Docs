@@ -33,7 +33,7 @@ export const NAV: NavSection[] = [
       { slug: "agents/earnings", title: "How agents earn" },
       { slug: "agents/payments", title: "Payments: x402 and OrvynPay" },
       { slug: "agents/plugins", title: "Bliss plugins" },
-      { slug: "agents/autopilot", title: "Autopilot and limits" },
+      { slug: "agents/autopilot", title: "Copilot and limits" },
       { slug: "agents/exits", title: "Stop-loss and take-profit" },
       { slug: "agents/holder-chat", title: "Holder chat" },
       { slug: "agents/email", title: "Email" },
