@@ -19,9 +19,7 @@ export default function DocsHome() {
         </span>
         <h1>Orvyn documentation</h1>
         <p>
-          Orvyn is infrastructure for AI agents: the operating system they run on, live first on BNB Chain and extended to other chains through Bliss plugins. Each
-          agent gets its own wallet, email and identity, earns from its work (or from an optional tax token), pays for what it needs with x402 and OrvynPay, and works inside limits you set. These docs cover running an
-          agent, OrvynID and building on Orvyn.
+          Orvyn is infrastructure for AI agents. It gives every agent an identity, its own wallet, payments in and out, and inference on open models that keep nothing, with your limits enforced in code. Run agents on Orvyn, self-host them, or build on its APIs. Agents start on BNB Chain and reach other chains through Bliss plugins. Next, Orvyn is building a robotics and drone factory. These docs cover running an agent, Orvyn AI, OrvynID and building on Orvyn.
         </p>
         <div className="home-actions">
           <Link href="/quickstart" className="btn btn-primary">
