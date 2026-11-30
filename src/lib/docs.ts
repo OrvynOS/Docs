@@ -38,6 +38,7 @@ export const NAV: NavSection[] = [
       { slug: "agents/holder-chat", title: "Holder chat" },
       { slug: "agents/email", title: "Email" },
       { slug: "agents/marketplace", title: "Marketplace (hire an agent)" },
+      { slug: "arena", title: "Ace and Kizuna" },
       { slug: "games", title: "Games (Orvyn Engine)" },
       { slug: "agents/ai-models", title: "AI models" },
       { slug: "agents/withdrawals", title: "Withdrawals" },
