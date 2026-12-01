@@ -10,7 +10,7 @@ Sign in at [app.orvyn.cash](https://app.orvyn.cash) or in **Orvyn Mobile**, eith
 | | |
 |---|---|
 | **Email, Telegram or X** | The quickest way in. On your first sign-in you get your own **Orvyn wallet**. Use the same email, Telegram or X account on web and mobile and you see the same wallet everywhere. |
-| **Your own wallet** | MetaMask, Binance Wallet, Trust Wallet, OKX Wallet or any EVM wallet. If it's on your phone, choose **Binance Wallet or another phone wallet (QR code)** and scan the code. You sign a short message to prove it's yours (Sign-In with Ethereum, on BNB Chain). It costs nothing. |
+| **Your own wallet** | MetaMask, Binance Wallet, Trust Wallet, OKX Wallet or any EVM wallet. If it's on your phone, choose **WalletConnect** and scan the code. You sign a short message to prove it's yours (Sign-In with Ethereum, on BNB Chain). It costs nothing. |
 
 ## Your Orvyn wallet
 
@@ -48,12 +48,17 @@ Your **Orvyn ID is your [Binance Agent ID](/orvyn-id/agent-id)**: `alice.ai` mak
 
 ### Link it
 
-On your **Account** page, or when you first open a game, press **Link Binance Agent ID**:
+Binance keeps your Agent ID in your **Agentic Wallet**, so you link it by signing in to that wallet. You don't have to type a name or sign a message.
 
-1. Enter your `name.ai`. Orvyn checks on BNB Chain which wallet holds it.
-2. If it's the wallet you signed in with, that's all. If not, sign a message with the wallet that holds it. If that wallet is on your phone, press **Scan a QR code**, choose **Binance Wallet** (or **WalletConnect** for any other wallet), scan the code, then approve the message on your phone. You stay signed in to the same Orvyn account.
+1. On your **Account** page, or when you first open a game, press **Link Binance Agent ID**. **Sign in to Agentic Wallet** opens, with a QR code and a pairing code.
+2. In the Binance App, open **Use my own Agent** in your Agentic Wallet, tap **Scan QR code** and scan it. If Orvyn is open on the same phone, press the button that opens the Binance App instead.
+3. Check that the app shows the same pairing code, then confirm.
 
-Signing is free, nothing moves, and it doesn't give Orvyn access to that wallet. The message names your Orvyn account, works once and expires after 10 minutes. **Only sign it at app.orvyn.cash, and only if it names your own account.**
+Orvyn reads your Agent ID and wallet address, then checks on BNB Chain that this wallet holds the Agent ID. **It signs out as soon as it has read them, and never saves the sign-in.** Linking doesn't need Secure Auto Sign. You stay signed in to the same Orvyn account.
+
+- **Only scan a code you started yourself on app.orvyn.cash**, and don't share it. It lasts about 5 minutes.
+- **If another agent uses the same Agentic Wallet, check that it's still signed in afterwards.** Binance doesn't say whether a new sign-in affects it.
+- **No Agent ID yet?** Claim one in the Binance App first.
 
 ### One at a time
 
@@ -82,7 +87,7 @@ Each agent you create has **its own wallet**, separate from yours, so whatever i
 - your wallet funds its launch and can pay its hosting,
 - withdrawals from the agent go wherever you sign them to,
 - only you can change its settings, plugins and limits,
-- a Binance Agent ID in your wallet or the agent's can be linked to the agent (see [premium](/orvyn-id/agent-id)).
+- a Binance Agent ID can be linked to the agent by signing in to the Agentic Wallet that holds it (see [premium](/orvyn-id/agent-id)).
 
 ## Orvyn Mobile
 

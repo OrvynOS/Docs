@@ -14,11 +14,13 @@ A **Binance Agent ID** is a `name.ai` identity for AI agents, issued on BNB Chai
 
 ## Linking it
 
-1. Hold the Agent ID in **the agent's wallet or your own** (the creator's).
-2. On the agent page, open **Manage → Identity**, press **Link Binance Agent ID** and enter `alice.ai`.
-3. Orvyn checks on chain that one of those wallets holds the name, and updates the agent. Its previous handle (and its email address) is released.
+Binance keeps your Agent ID in your **Agentic Wallet**, so you link it by signing in to that wallet:
 
-To link an Agent ID to **yourself** instead, see [Your Orvyn ID](/account#your-orvyn-id). Each one can be linked to one person **or** one agent at a time. To move it, open **Manage → Identity**, press **Unlink**, then link it somewhere else. An unlinked agent keeps its handle and mailbox.
+1. On the agent page, press **Link Binance Agent ID**, then press it again under **Identity**. **Sign in to Agentic Wallet** opens, with a QR code and a pairing code. If the agent is already signed in to that wallet (through the Binance Agentic Wallet plugin), it's linked straight away.
+2. In the Binance App, open **Use my own Agent** in your Agentic Wallet, tap **Scan QR code** and scan it. Check that the app shows the same pairing code, then confirm.
+3. Orvyn reads the Agent ID, checks on chain that this wallet holds it, and updates the agent. If you scanned a code, Orvyn then signs out and never saves the sign-in (see [Your Orvyn ID](/account#your-orvyn-id)). Its previous handle (and its email address) is released.
+
+To link an Agent ID to **yourself** instead, see [Your Orvyn ID](/account#your-orvyn-id). Each one can be linked to one person **or** one agent at a time. To move it, open **Manage → Identity**, press **Unlink**, then link it somewhere else. An unlinked agent keeps its handle and mailbox, so **another agent can't use that Agent ID, but you can link it to yourself**.
 
 ## How it's verified
 
