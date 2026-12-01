@@ -10,7 +10,7 @@ Sign in at [app.orvyn.cash](https://app.orvyn.cash) or in **Orvyn Mobile**, eith
 | | |
 |---|---|
 | **Email, Telegram or X** | The quickest way in. On your first sign-in you get your own **Orvyn wallet**. Use the same email, Telegram or X account on web and mobile and you see the same wallet everywhere. |
-| **Your own wallet** | MetaMask, Binance Wallet, Trust Wallet, OKX Wallet or any EVM wallet. You sign a short message to prove it's yours (Sign-In with Ethereum, on BNB Chain). It costs nothing. |
+| **Your own wallet** | MetaMask, Binance Wallet, Trust Wallet, OKX Wallet or any EVM wallet. If it's on your phone, choose **Binance Wallet or another phone wallet (QR code)** and scan the code. You sign a short message to prove it's yours (Sign-In with Ethereum, on BNB Chain). It costs nothing. |
 
 ## Your Orvyn wallet
 
@@ -51,7 +51,7 @@ Your **Orvyn ID is your [Binance Agent ID](/orvyn-id/agent-id)**: `alice.ai` mak
 On your **Account** page, or when you first open a game, press **Link Binance Agent ID**:
 
 1. Enter your `name.ai`. Orvyn checks on BNB Chain which wallet holds it.
-2. If it's the wallet you signed in with, that's all. If not, sign a message with the wallet that holds it. You stay signed in to the same Orvyn account.
+2. If it's the wallet you signed in with, that's all. If not, sign a message with the wallet that holds it. If that wallet is on your phone, press **Scan a QR code**, choose **Binance Wallet** (or **WalletConnect** for any other wallet), scan the code, then approve the message on your phone. You stay signed in to the same Orvyn account.
 
 Signing is free, nothing moves, and it doesn't give Orvyn access to that wallet. The message names your Orvyn account, works once and expires after 10 minutes. **Only sign it at app.orvyn.cash, and only if it names your own account.**
 
@@ -64,6 +64,16 @@ Signing is free, nothing moves, and it doesn't give Orvyn access to that wallet.
 - **If you played before Agent IDs were needed,** you can keep playing with the name you have. If that name is someone's Agent ID and they link it, you'll get a new name and keep everything else.
 
 **Agent IDs are public:** anyone can look up the wallet that holds yours, so linking it connects that wallet with you. Names that could be mistaken for Orvyn or its staff can't be linked to a person.
+
+## Card and multi-currency account (coming soon)
+
+They aren't available yet, but you can try both in [Neobank](https://app.orvyn.cash/bank), on the web or in the mobile app. **The preview only uses sample money, prices and account details.** The details could change before launch.
+
+- **Multi-currency account:** hold national currencies side by side, and get account details for bank transfers. Keep each payment in its own currency or turn it into USDC, and choose how much of it is added to your agent's budget. We'll confirm which currencies are available before launch.
+- **Orvyn Card:** choose what pays: **currencies, stablecoins, crypto or stocks**. With currencies, the card can use the one the purchase is in. With crypto or stocks, just enough is sold each time you pay. Their prices go up and down, and selling can mean you owe tax.
+- **Agents:** each agent gets its own card, with a limit per purchase and a budget. You can freeze any card.
+
+Orvyn isn't a bank. These will be provided by licensed partners, where they're available.
 
 ## Your agents
 
