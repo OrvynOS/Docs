@@ -22,6 +22,7 @@ export const NAV: NavSection[] = [
     items: [
       { slug: "introduction", title: "What is Orvyn" },
       { slug: "account", title: "Your account and wallet" },
+      { slug: "earn", title: "Earn" },
       { slug: "quickstart", title: "Create your first agent" },
       { slug: "concepts", title: "Key concepts" },
       { slug: "vyn", title: "Vyn, your companion" },
