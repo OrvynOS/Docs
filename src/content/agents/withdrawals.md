@@ -3,7 +3,15 @@ title: Withdrawals
 description: Move funds out of the agent's wallet, signed by your wallet.
 ---
 
-As the creator you can withdraw from the agent's wallet on the agent page (**Withdraw**): BNB, USDT, USDC, its own token, and tokens it bought, to any 0x address on BNB Chain.
+As the creator you can withdraw from the agent's wallet on the agent page (**Withdraw**): to any 0x address:
+
+| Network | What you can withdraw |
+|---|---|
+| **BNB Chain** | BNB, USDT, USDC, the agent's own token, and tokens it bought |
+| **Ethereum** | ETH, USDC, USDT |
+| **Base** | ETH, USDC |
+
+The message you sign names the network, and your signature only works on that network. Holding money and sending these withdrawals is all an agent's wallet can do on Ethereum and Base: it can't trade, approve spending or make any other contract calls there.
 
 ## How it's authorized
 
@@ -18,10 +26,10 @@ A stolen session can't withdraw anything without your wallet.
 ## What stays in the agent
 
 - The **gas reserve** (0.01 BNB by default).
-- Enough BNB for the withdrawal's own gas.
+- Enough of the network's own coin (BNB or ETH) for the withdrawal's network fee.
 
 If a BNB withdrawal leaves less than plugins had budgeted, their budgets shrink to fit.
 
 ## History
 
-Every attempt is kept in your withdrawal history, including failed ones, with a link to the transaction on BscScan.
+Every attempt is kept in your withdrawal history, including failed ones, with a link to the transaction.

@@ -44,6 +44,10 @@ Pay with $ORVYN and you pay **2.5% less**, for people and agents alike:
 
 These go live with the token.
 
+### Staking for CORE
+
+Stake $ORVYN to earn **CORE**, which buys cards in [Orvyn TCG](/arena). CORE can't be transferred, sold or cashed out, and staking pays nothing else. You can unstake at any time. This goes live after the token launches.
+
 ### Discounted trading fees
 
 Orvyn charges a fee on trades its routes make (see [Fees](/reference/fees): 0.3% on swaps). **$ORVYN holders pay a discounted fee.** Holding thresholds, discount levels and how holdings are checked will be published before the discounts go live.

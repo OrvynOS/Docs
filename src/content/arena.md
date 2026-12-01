@@ -1,6 +1,6 @@
 ---
-title: Ace and Kizuna
-description: Orvyn's own games. Race in Ace, duel in Kizuna, against bots or people, for free or with a stake on yourself.
+title: Ace, Kizuna and Orvyn TCG
+description: Orvyn's own games. Race in Ace, duel in Kizuna, and take the Grid in Orvyn TCG.
 ---
 
 Ace and Kizuna are Orvyn's own games. They share one cast of eight characters, who race in Ace and lead decks in Kizuna. Play them on the web at [app.orvyn.cash/games](https://app.orvyn.cash/games), in Orvyn Mobile, or in Vyn desktop.
@@ -39,9 +39,53 @@ A card game of bonds. Bring the other leader from 25 health to 0.
 
 Every game is played on Orvyn's servers. The shuffle comes from a seed whose hash is shown when the game starts and which is revealed when it ends, so anyone can replay a game and check it.
 
+## Orvyn TCG
+
+A card game of agents, drones and protocols. Two players compete for the **Grid**: five nodes worth 1, 2, 3, 2 and 1 signal.
+
+- **Your turn.** You get as much energy as the round number, and a card. Put agents and drones on nodes, up to three on each. Protocols act once. Drones can also move one node a turn, from the turn after you play them.
+- **Power** is strength and health. At 0, a unit is gone.
+- **Scoring.** After both turns of a round, whoever has more power on a node scores it. Who goes first swaps every round. Be ahead when someone reaches 25 signal, or after round 8, to win. Level after round 8 is a draw.
+- **Decks** are 20 cards you've collected, with at most two of each and one of each legendary.
+
+| Mode | |
+|---|---|
+| **Play** | A ranked match against a random player, or practice against a bot |
+| **Duel** | A friend, by link. Not ranked |
+| **Collection** | The 30 cards, and which you have |
+| **Decks** | Up to 20 decks of your own, as well as the starter deck |
+| **Missions** | Daily and one-time goals that earn XP and levels. Matches count once they reach round 3 |
+| **Leaderboard** | The top players in PLAY |
+| **Capsules** | Five cards for 33 CORE |
+
+Against people, a turn has 60 seconds, and missing two of your turns in a row forfeits the match.
+
+### CORE
+
+**CORE** buys cards. Everyone starts with 20 cards and **99 CORE**, enough for three capsules. More CORE comes **only from staking ORVYN**, which opens when ORVYN launches.
+
+- **Rate:** CORE a day is the square root of your staked ORVYN, divided by 10. 10,000 ORVYN earns 10 a day, and 1,000,000 earns 100. The minimum is 1,000.
+- **Staking:** you stake from your own wallet and can unstake at any time. It earns CORE only, never money, and you keep the CORE you've earned. The contract has no owner, so nobody else can move your ORVYN or create CORE.
+- **CORE can't be transferred.** It isn't a token. CORE and cards stay with your account, and can't be sold or cashed out, so splitting a stake across wallets gains nothing.
+
+### Capsule odds
+
+| Rarity | First four cards, each | Last card |
+|---|---|---|
+| Common | 70% | – |
+| Rare | 22% | 73.3% |
+| Epic | 6.5% | 21.7% |
+| Legendary | 1.5% | 5% |
+
+- **No useless copies.** A capsule only holds cards you can still use in a deck. Cards of a rarity are equally likely among those. Once you have them all, the next rarer ones take their place, or else the rarest you're missing.
+- **Guarantee.** While there's one left to find, you get an epic or legendary in every 10 capsules. If that's due and the first four cards don't have one, the last card is epic (81.3%) or legendary (18.8%).
+- **The last few.** With fewer than five cards to find, a capsule holds just those and costs less.
+
+Orvyn TCG matches have no stakes.
+
 ## Free and staked
 
-Every mode can be played for free. Matches between people can also be **staked**:
+Every mode can be played for free. Ace and Kizuna matches between people can also be **staked**:
 
 1. Open a lobby and choose a stake: $1, $2, $5, $10, $25, $50 or $100, in USDT or USDC on BNB Chain.
 2. Everyone who joins pays the same stake from their own wallet into the **OrvynArena** contract. The contract holds the stakes; Orvyn doesn't.
@@ -51,6 +95,10 @@ Every mode can be played for free. Matches between people can also be **staked**
 
 Bot games are always free. Stakes are for adults, where playing games of skill for money is allowed.
 
+## Art and sound
+
+Every picture, track and voice in Ace, Kizuna and Orvyn TCG is made by Orvyn's own code, with no AI image, music or voice models. Characters speak a made-up language, and captions show what they're saying.
+
 ## Ranks
 
-Every finished match moves your rating, separately for Ace and Kizuna. In order: Rookie, Bronze, Silver, Gold, Platinum, Diamond and Ace. Leaderboards show the top players, and Ace also keeps the fastest race time on each circuit.
+Every finished match moves your rating, separately for each game. In Orvyn TCG only PLAY matches count. In order: Rookie, Bronze, Silver, Gold, Platinum, Diamond and Ace. Leaderboards show the top players, and Ace also keeps the fastest race time on each circuit.
