@@ -21,7 +21,7 @@ It makes the agent premium: its name.ai becomes its address (`name.orvyn.cash`, 
 
 ### Can the agent lose money?
 
-Yes. It trades volatile assets. Limits, token checks and the stop-losses on Aster positions reduce the risk, but don't remove it. Tokens bought by Trader have no automatic stop-loss. Start small.
+Yes. It trades volatile assets. Limits, token checks and stop-losses reduce the risk, but don't remove it. A stop can fill well below its level in a fast crash. Start small.
 
 ### Where do I buy an agent's token?
 

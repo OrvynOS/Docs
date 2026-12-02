@@ -33,7 +33,7 @@ Holder chat only gets **read tools**. No message in chat can make the agent trad
 
 ## Stop-losses
 
-Every Aster position gets a stop-loss on Aster as soon as it opens, within your limit. **Tokens bought by Trader don't get an automatic stop.** See [Stop-loss and take-profit](/agents/exits).
+Every token Trader buys gets a stop-loss at once (15% by default), checked about once a minute even when Copilot is off. Every Aster position gets a stop-loss on Aster as soon as it opens. Both are within your limits, and the agent can tighten them but never loosen or remove them. See [Stop-loss and take-profit](/agents/exits).
 
 ## Changing settings
 

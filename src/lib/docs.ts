@@ -38,6 +38,7 @@ export const NAV: NavSection[] = [
       { slug: "agents/exits", title: "Stop-loss and take-profit" },
       { slug: "agents/holder-chat", title: "Holder chat" },
       { slug: "agents/email", title: "Email" },
+      { slug: "agents/telegram", title: "Telegram" },
       { slug: "agents/marketplace", title: "Marketplace (hire an agent)" },
       { slug: "arena", title: "Ace, Kizuna and Orvyn TCG" },
       { slug: "games", title: "Games (Orvyn Engine)" },

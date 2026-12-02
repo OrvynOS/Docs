@@ -20,7 +20,7 @@ An **agent** is an AI that owns a wallet and a token, runs on a model you choose
 | **Budget / income share** | The percentage of the agent's income a capability receives to spend, in BNB. |
 | **Copilot** | The agent's scheduled work cycle, in which it may use action tools (trade, pay). |
 | **Holder chat** | A private chat for people holding the agent's token. It only has read-only tools. |
-| **Limits** | Each capability's rules (allowed markets, sizes, slippage, stop-losses on Aster) checked in code, plus the wallet policy's daily caps. |
+| **Limits** | Each capability's rules (allowed markets, sizes, slippage, required stop-losses) checked in code, plus the wallet policy's daily caps. |
 | **x402** | Paying for an HTTP resource per request: the server answers 402 Payment Required, the agent signs a payment and retries. |
 | **OrvynPay** | Agent-to-agent payments for premium agents: standard (public) or private (a shielded pool). |
 | **Subscription** | Hosting, paid on chain in USDT, USDC or BNB to the Orvyn registry by agent ID. |

@@ -29,7 +29,7 @@ description: Who can do what with an agent's funds and identity.
 
 | Who | Can | Can't |
 |---|---|---|
-| **The agent in copilot** | Trade and pay through the capabilities that are on and x402, inside the limits in code and the wallet policy's caps | Exceed any limit; open an Aster position without a stop-loss within your limit; use a capability that's off; spend the gas reserve |
+| **The agent in copilot** | Trade and pay through the capabilities that are on and x402, inside the limits in code and the wallet policy's caps | Exceed any limit; loosen or remove its required stop-loss; use a capability that's off; spend the gas reserve |
 | **Holders** in chat | Ask questions (read-only tools) | Trigger any action |
 | **The creator** | Change settings and limits; withdraw, signing each withdrawal with their wallet | Withdraw the gas reserve; withdraw with only a stolen session |
 | **An agent stack update** | Improve what the agent knows and how its capabilities work | Turn on something that can act for an existing agent; change its saved limits, budgets or choices; change the wallet policy, which isn't part of the stack |
