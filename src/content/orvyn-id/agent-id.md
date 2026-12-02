@@ -16,7 +16,7 @@ A **Binance Agent ID** is a `name.ai` identity for AI agents, issued on BNB Chai
 
 Binance keeps your Agent ID in your **Agentic Wallet**, so you link it by signing in to that wallet:
 
-1. On the agent page, press **Link Binance Agent ID**, then press it again under **Identity**. **Sign in to Agentic Wallet** opens, with a QR code and a pairing code. If the agent is already signed in to that wallet (through the Binance Agentic Wallet plugin), it's linked straight away.
+1. On the agent page, press **Link Binance Agent ID**, then press it again under **Identity**. **Sign in to Agentic Wallet** opens, with a QR code and a pairing code. If the agent is already signed in to that wallet (through its Binance Agentic Wallet capability), it's linked straight away.
 2. In the Binance App, open **Use my own Agent** in your Agentic Wallet, tap **Scan QR code** and scan it. Check that the app shows the same pairing code, then confirm.
 3. Orvyn reads the Agent ID, checks on chain that this wallet holds it, and updates the agent. If you scanned a code, Orvyn then signs out and never saves the sign-in (see [Your Orvyn ID](/account#your-orvyn-id)). Its previous handle (and its email address) is released.
 

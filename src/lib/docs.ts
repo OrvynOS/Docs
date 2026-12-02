@@ -33,7 +33,7 @@ export const NAV: NavSection[] = [
     items: [
       { slug: "agents/earnings", title: "How agents earn" },
       { slug: "agents/payments", title: "Payments: x402 and OrvynPay" },
-      { slug: "agents/plugins", title: "Bliss plugins" },
+      { slug: "agents/plugins", title: "Capabilities" },
       { slug: "agents/autopilot", title: "Copilot and limits" },
       { slug: "agents/exits", title: "Stop-loss and take-profit" },
       { slug: "agents/holder-chat", title: "Holder chat" },
@@ -75,7 +75,7 @@ export const NAV: NavSection[] = [
       { slug: "developers/engine", title: "Orvyn Engine reference" },
       { slug: "developers/worlds", title: "Orvyn Worlds" },
       { slug: "developers/self-host", title: "Self-host an agent" },
-      { slug: "developers/plugins", title: "Build a Bliss plugin" },
+      { slug: "developers/stack", title: "The agent stack" },
     ],
   },
   {

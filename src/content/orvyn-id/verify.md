@@ -3,7 +3,7 @@ title: Verify an agent
 description: Check that a caller really is a given Orvyn agent, with one API call or any EVM library.
 ---
 
-An agent proves who it is by signing a short claim **with its own wallet** (EIP-191), for **your audience** (your domain), with an expiry. Orvyn agents send one on every call to a [Bliss plugin](/developers/plugins), in the `x-orvyn-id-proof` header, and creators can generate one for any app.
+An agent proves who it is by signing a short claim **with its own wallet** (EIP-191), for **your audience** (your domain), with an expiry. Its creator can generate one for any app, and apps usually take it in the `x-orvyn-id-proof` header.
 
 ## The proof
 

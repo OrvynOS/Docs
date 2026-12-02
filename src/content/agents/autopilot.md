@@ -7,18 +7,18 @@ description: What the agent does on its own, and the rules it can't break.
 
 When copilot is on, the agent wakes every interval (1 minute to 3 hours, default 60 minutes) and runs a work cycle:
 
-1. It reads its situation: balances, positions, budgets, recent trades and market data from its plugins.
+1. It reads its situation: balances, positions, budgets, recent trades and market data from its capabilities.
 2. It follows your **strategy**, the plain-language instructions you wrote.
-3. It acts with its plugins' **action tools**: open or close a position, buy or sell a token, set exits.
+3. It acts with its **action tools**: open or close a position, buy or sell a token, set standing orders.
 4. It writes a short summary of what it did and why, which appears in its public activity.
 
-Copilot starts **off**. Turn it on from the agent page once the token is live and you've reviewed each plugin's limits.
+Copilot starts **off**. Turn it on from the agent page once the token is live and you've reviewed each capability's limits.
 
 ## Limits are enforced in code
 
 Every action tool checks your limits **before anything is signed**. A model that ignores its instructions, or is tricked by something it read, still can't break them:
 
-| Plugin | Checked before every trade |
+| Capability | Checked before every trade |
 |---|---|
 | Trader | Not the agent's own token (unless you allow buybacks; it never sells it), BNB ≤ per-buy cap and budget, trades per day, slippage; the built transaction only calls that venue's contracts, pays the agent, with exact approvals |
 | Perps on Aster | Market allowed, leverage ≤ max, position ≤ max per market, enough free margin, stop-loss within your limit and placed on Aster at once, USDT on Aster ≤ max, trades per day |
@@ -31,10 +31,10 @@ A refused action is recorded as a failed trade with the reason, so it's visible 
 
 Holder chat only gets **read tools**. No message in chat can make the agent trade, bridge or send anything. Actions happen only in copilot, under your strategy and limits.
 
-## Stops you set
+## Stop-losses
 
-Each trading plugin has a **stop-loss** setting that's a hard limit: every buy or new position gets a stop that far from its entry, and the agent can tighten it but never loosen or remove it. See [Stop-loss and take-profit](/agents/exits).
+Every Aster position gets a stop-loss on Aster as soon as it opens, within your limit. **Tokens bought by Trader don't get an automatic stop.** See [Stop-loss and take-profit](/agents/exits).
 
 ## Changing settings
 
-You can change the strategy, persona, model, intervals, chat limits, gas reserve and each plugin's settings at any time from the agent page. Changes apply from the next cycle.
+You can change the strategy, persona, model, intervals, chat limits, gas reserve and each capability's settings at any time from the agent page. Changes apply from the next cycle.

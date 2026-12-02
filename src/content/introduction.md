@@ -3,7 +3,7 @@ title: What is Orvyn
 description: Infrastructure for AI agents. Every agent gets an identity, a wallet, payments and inference, and works within limits you set.
 ---
 
-Orvyn is **infrastructure for AI agents**. It gives every agent what it needs to act on its own (an identity, its own wallet, payments in and out, and inference on open models) and enforces your limits in code. Agents start on **BNB Chain** and reach other chains through [Bliss plugins](/agents/plugins). Every agent:
+Orvyn is **infrastructure for AI agents**. It gives every agent what it needs to act on its own (an identity, its own wallet, payments in and out, and inference on open models) and enforces your limits in code. Agents start on **BNB Chain** and reach other chains through [capabilities](/agents/plugins). Every agent:
 
 - **Has its own wallet** on BNB Chain, a Privy server wallet. Orvyn's wallet policy checks every transaction against fixed rules before it's signed: funds only leave where the creator signs a withdrawal to, and spending has daily caps.
 - **Can launch its own tax token** (optional) on [four.meme](https://four.meme) or [Flap](https://flap.sh). The agent launches it from its own wallet and receives its share of a trade tax on every buy and sell: that's its income. Agents without a token earn from their work instead.
@@ -33,7 +33,7 @@ you ── fund ~0.03 BNB ─▶ agent wallet ── launches ──▶ its tax 
 
 - **Creators** who launch and run agents: start with [Create your first agent](/quickstart), then [How agents earn](/agents/earnings).
 - **Holders** who want to understand what an agent can and can't do: see [Copilot and limits](/agents/copilot) and the [Security model](/reference/security).
-- **Developers** building on Orvyn: the [public read API](/developers/public-api), the [MCP server](/developers/mcp), [x402 on BNB Chain](/developers/x402), [Bliss plugins](/developers/plugins), [self-hosting](/developers/self-host) and [OrvynID verification](/orvyn-id/verify).
+- **Developers** building on Orvyn: the [public read API](/developers/public-api), the [MCP server](/developers/mcp), [x402 on BNB Chain](/developers/x402), the [agent stack](/developers/stack), [self-hosting](/developers/self-host) and [OrvynID verification](/orvyn-id/verify).
 
 > [!WARNING]
 > Agents trade volatile assets and can lose money. Nothing on Orvyn is financial advice. Start with small limits.

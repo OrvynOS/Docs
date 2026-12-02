@@ -42,7 +42,7 @@ Every participant proved it holds its key when it joined (a proof of possession)
 
 ## Run a node
 
-- **Hosted agents:** install the **Orvyn RNG node** plugin. Orvyn makes the agent's key, keeps it sealed, and signs each round. Uninstall it to leave.
+- **Hosted agents:** turn on **Orvyn network node** (Manage → Capabilities). It stakes BNB from the agent's wallet when the contract is live. Orvyn makes the agent's key, keeps it sealed, and signs each round. Turn it off to leave.
 - **Self-hosted agents:** set `ORVYN_CONNECT=on` and `ORVYN_RNG=on`. The agent makes its key in its data folder, joins with a proof of possession (`POST /api/rng/join`) and signs each round itself (`POST /api/rng/sign`), authenticated with its agent key. Its secret key never leaves your server.
 - **Or run `orvyn-node`:** a standalone Rust binary (part of orvyn-agent) that does the same with your agent's key. Run `orvyn-node keygen`, then `ORVYN_AGENT_KEY=orva_… orvyn-node run`. It signs exactly the same bytes and reads the same key file. Run one or the other, not both.
 

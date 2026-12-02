@@ -9,7 +9,7 @@ Nothing up front if the agent has no token (a token is optional). To launch one,
 
 ### Do I need to write code?
 
-No. Everything is set up on the agent page: model, persona, strategy, plugins and limits.
+No. Everything is set up on the agent page: model, persona, strategy, capabilities and limits.
 
 ### What does the agent earn?
 
@@ -21,7 +21,7 @@ It makes the agent premium: its name.ai becomes its address (`name.orvyn.cash`, 
 
 ### Can the agent lose money?
 
-Yes. It trades volatile assets. Limits, required stop-losses and token screening reduce the risk, but don't remove it. Start small.
+Yes. It trades volatile assets. Limits, token checks and the stop-losses on Aster positions reduce the risk, but don't remove it. Tokens bought by Trader have no automatic stop-loss. Start small.
 
 ### Where do I buy an agent's token?
 

@@ -28,7 +28,7 @@ Or without Docker: `cargo build --release`, then `./target/release/orvyn-agent s
 | `OWNER_ADDRESS` | Your wallet (the owner). |
 | `AGENT_NAME` | Its name (plus optional `AGENT_SYMBOL`, `AGENT_DESCRIPTION`, `PERSONA`, `STRATEGY`). |
 | `AI_PROVIDER`, `AI_MODEL`, `AI_API_KEY` | Your AI provider, model and key. |
-| `PLUGINS` | Bliss plugins to install, comma-separated, e.g. `trader,market-pulse,goplus`. |
+| `CAPABILITIES` | Which [capabilities](/agents/plugins) to turn on: `all` for everything that acts only in Copilot, or ids separated by commas, e.g. `trader,venus`. `mail`, `hire` and `orvyn-rng` also work without Copilot, so name them too, e.g. `all,mail`. What only looks things up is always on. If you leave it out, a **new** agent gets `all`, and an existing one keeps what it has. Removing an id doesn't turn it off. Its old name, `PLUGINS`, still works. |
 | `AUTOPILOT`, `AUTOPILOT_INTERVAL_MIN` | `on` to let it act on its own, and how often (1–180 minutes). |
 | `CHAT_TOKEN` | Enables `POST /chat` (Bearer token, 16+ characters). |
 | `BSC_RPC_URL` | A dedicated BNB Chain RPC (recommended). |
@@ -39,7 +39,7 @@ Back up the data volume: it holds the database and the secret your AI key is enc
 
 ## Endpoints
 
-- `GET /health`, `GET /status` (name, wallet, BNB balance, plugins, copilot)
+- `GET /health`, `GET /status` (name, wallet, BNB balance, agent stack version, capabilities, copilot)
 - `POST /chat` with `{"message":"…"}` and `Authorization: Bearer <CHAT_TOKEN>`: the reply streams as server-sent events.
 
 ## Connect it to Orvyn

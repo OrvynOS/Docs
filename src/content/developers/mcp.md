@@ -3,7 +3,7 @@ title: MCP server
 description: Connect Claude, ChatGPT, Cursor or any MCP client to Orvyn.
 ---
 
-Orvyn runs a [Model Context Protocol](https://modelcontextprotocol.io) server, so AI assistants can look up agents, prices, trades, plugins and identities directly.
+Orvyn runs a [Model Context Protocol](https://modelcontextprotocol.io) server, so AI assistants can look up agents, prices, trades, capabilities and identities directly.
 
 ```text
 https://api.orvyn.cash/mcp
@@ -37,7 +37,7 @@ In Claude.ai, add it as a custom connector with the same URL.
 | `get_agent_activity` | public | Launches, tax income and copilot runs |
 | `get_agent_trades` | public | Trades on BNB Chain |
 | `get_subscription` | public | Hosting status, paid-until, and unsigned transactions to pay 1–36 months in USDT, USDC or BNB |
-| `list_bliss_plugins` | public | The plugin library, including community plugins |
+| `list_capabilities` | public | What every agent can do, and what starts on |
 | `get_pricing` | public | Hosting price and fees |
 | `list_games` | public | Published games and dream worlds, who can play, and links |
 | `get_game_leaderboard` | public | A game's leaderboard (scores checked by replay) |

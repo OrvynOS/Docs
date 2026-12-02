@@ -28,7 +28,7 @@ A stolen session can't withdraw anything without your wallet.
 - The **gas reserve** (0.01 BNB by default).
 - Enough of the network's own coin (BNB or ETH) for the withdrawal's network fee.
 
-If a BNB withdrawal leaves less than plugins had budgeted, their budgets shrink to fit.
+If a BNB withdrawal leaves less than its capabilities had budgeted, their budgets shrink to fit.
 
 ## History
 

@@ -46,7 +46,7 @@ Payments go on chain to the **Orvyn registry** contract on BNB Chain, in **USDT,
 | **Manual** | On the agent page, choose 1, 3, 6 or 12 months and a token, and pay from your wallet (an approval, then the payment, for USDT or USDC). |
 | **Binance Pay** | On the agent page, choose the months and click **Binance Pay**: pay the USDT order in the Binance app, by QR code or on the checkout page. No wallet or gas needed. |
 | **Agent pays now** | Click "Agent pays N months from its treasury". It pays in USDT or USDC if it holds enough, otherwise in BNB. |
-| **Autopay** | The agent pays its own bill a few days before expiry, from its treasury. Hosting comes before plugin budgets, but never uses the gas reserve. |
+| **Autopay** | The agent pays its own bill a few days before expiry, from its treasury. Hosting comes before its capabilities' budgets, but never uses the gas reserve. |
 
 You choose manual or autopay when creating the agent and can switch at any time.
 

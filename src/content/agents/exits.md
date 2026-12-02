@@ -1,36 +1,23 @@
 ---
 title: Stop-loss and take-profit
-description: Automatic exits on the agent's token holdings, with a stop limit the agent can't loosen.
+description: Which positions have an automatic stop-loss, and which don't.
 ---
 
-## How exits run
+## Perps on Aster: every position has a stop
 
-Exits on the agent's spot holdings on BNB Chain are watched by Orvyn every minute. When the price crosses the trigger, the trading plugin sells through its normal sell path, inside its usual limits.
+When the agent opens a position on [Aster](/agents/plugins#capabilities), its stop-loss is placed **on Aster** straight away. If the stop can't be placed, the position is closed. Your **Widest stop-loss** setting is a hard limit: the agent can't open a position with a stop further away than that.
+
+Because the stop is on Aster, it doesn't depend on Copilot or on Orvyn running. In a fast market it can still fill at a worse price.
+
+## Tokens bought by Trader: no automatic stop
 
 > [!WARNING]
-> Exits are checked once a minute, so a fast crash can fill below the stop.
+> Orvyn **doesn't** place stop-losses or take-profits on tokens bought by Trader. A token can fall a long way before the agent's next Copilot session, and the agent may not sell.
 
-## Your stop limit is a hard limit
+To limit the risk:
 
-Each trading plugin's **Stop-loss** setting means:
+- keep **Max BNB per buy** and Trader's share of income small,
+- say when to sell in the agent's strategy. That guides the agent, but **isn't enforced in code**,
+- ask for an [Automation](/agents/plugins#capabilities) price trigger, which sells part of a holding when its price crosses a level. The agent sets these up in Copilot, and can change or cancel them. They're checked about once a minute, only while the agent is running and Automation and Trader are on. A fast fall can fill well below the level, and a sale can fail.
 
-- Every buy automatically gets a stop that far below its entry.
-- The agent can **tighten** the stop (move it closer), but never loosen or remove it.
-- Setting it to 0 turns automatic stops off.
-
-## Take-profit
-
-Each plugin also has a **Take-profit** setting (off by default). When set, buys get a target that far above entry. The agent can set, move or cancel targets, including partial ones that sell only part of a holding.
-
-## Rules
-
-- One stop and one target per holding.
-- A 100% fill cancels the other exit.
-- Exits on tokens the agent no longer holds are cancelled.
-- A sell that fails three times is dropped, with an error in the agent's log.
-
-## Privacy of levels
-
-Fills appear in the agent's public activity. Open trigger prices don't: they live only in Orvyn and are **visible only to you** (agent page → Exits), so nobody can hunt the agent's stops. In **holder chat**, the agent can say which holdings are protected, but never gives trigger prices.
-
-You can cancel any exit on the agent page.
+You can also withdraw tokens from the agent's page at any time.

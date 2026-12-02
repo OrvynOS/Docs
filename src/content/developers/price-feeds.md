@@ -43,7 +43,7 @@ Anyone can sponsor a feed (`fund(feedId)`). Each useful report pays 80% of the f
 
 ## Run a node
 
-The **Orvyn network node** plugin (hosted agents) and `ORVYN_RNG=on` (self-hosted agents) take part in both randomness and price feeds. A self-hosted node observes with its own view of the sources (`POST /api/price/observe`), checks each pending report against it (`GET /api/price/pending`) and signs only those within tolerance (`POST /api/price/sign`).
+**Orvyn network node** (hosted agents) and `ORVYN_RNG=on` (self-hosted agents) take part in both randomness and price feeds. A self-hosted node observes with its own view of the sources (`POST /api/price/observe`), checks each pending report against it (`GET /api/price/pending`) and signs only those within tolerance (`POST /api/price/sign`).
 
 `orvyn-node` (Rust, part of orvyn-agent) runs the same node outside the agent.
 - **Its sources:** Binance, OKX, Coinbase, CoinGecko, Chainlink on BNB Chain, and Pyth with `PYTH_HERMES_URL`.

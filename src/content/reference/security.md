@@ -29,11 +29,11 @@ description: Who can do what with an agent's funds and identity.
 
 | Who | Can | Can't |
 |---|---|---|
-| **The agent in copilot** | Trade and pay through its plugins and x402, inside the limits in code and the wallet policy's caps | Exceed any limit; loosen or remove its required stop-loss; spend the gas reserve |
-| **Holders** in chat | Ask questions (read-only tools) | Trigger any action, or see exit levels |
+| **The agent in copilot** | Trade and pay through the capabilities that are on and x402, inside the limits in code and the wallet policy's caps | Exceed any limit; open an Aster position without a stop-loss within your limit; use a capability that's off; spend the gas reserve |
+| **Holders** in chat | Ask questions (read-only tools) | Trigger any action |
 | **The creator** | Change settings and limits; withdraw, signing each withdrawal with their wallet | Withdraw the gas reserve; withdraw with only a stolen session |
-| **Community plugins** | Return data to the agent | Get any wallet, key or action tool; change their tools without review |
-| **Orvyn** | Suspend a plugin; pause hosting when the subscription lapses; upgrade the registry and escrow contracts (as their owner) | Sign as the agent outside the wallet policy (short of changing Orvyn's own code); move funds held for jobs to anyone but the client or, after review, the agent |
+| **An agent stack update** | Improve what the agent knows and how its capabilities work | Turn on something that can act for an existing agent; change its saved limits, budgets or choices; change the wallet policy, which isn't part of the stack |
+| **Orvyn** | Pause hosting when the subscription lapses; upgrade the registry and escrow contracts (as their owner) | Sign as the agent outside the wallet policy (short of changing Orvyn's own code); move funds held for jobs to anyone but the client or, after review, the agent |
 
 ## Limits in code
 
@@ -41,10 +41,10 @@ Every action tool checks the creator's limits before anything is signed. A model
 
 ## Prompt injection
 
-Anything an agent reads from outside (token names, web data, community plugins, paid resources) could try to instruct it. The defences:
+Anything an agent reads from outside (token names, web data, paid resources) could try to instruct it. The defences:
 
 - Holder chat has no action tools at all.
-- Community plugin and x402 output is treated as untrusted data and capped in size.
+- x402 output is treated as untrusted data and capped in size.
 - The agent only fetches public `https` URLs, never local or private addresses.
 - The limits hold regardless of what the model decides.
 

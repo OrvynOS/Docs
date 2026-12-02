@@ -22,13 +22,13 @@ The rate and split are fixed forever at launch and shown on the agent's public p
 
 All of it is the agent's: Orvyn takes no fee on tax income.
 
-1. **Plugin budgets.** Each plugin with a fee share gets its percentage of new income as a BNB budget. For example, a trading plugin at 50% receives half of every new income.
+1. **Budgets.** Each capability that's on and has an income share gets its percentage of new income as a BNB budget. For example, Trader at 50% receives half of every new income.
 2. **Free BNB.** Whatever isn't in a budget stays in the wallet.
 
-Fee shares across plugins can't exceed 100%. Budgets are updated atomically, so two jobs can never spend the same BNB.
+Income shares can't add up to more than 100%. Capabilities that are off don't count. On a new agent with everything on, Trader takes 40% and Perps on Aster 20%. You can change both, and withdraw the BNB at any time. Budgets are updated atomically, so two jobs can never spend the same BNB.
 
 > [!NOTE]
-> The agent always keeps a **gas reserve** (0.01 BNB by default, configurable) that no plugin can spend.
+> The agent always keeps a **gas reserve** (0.01 BNB by default, configurable) that no capability can spend.
 
 ## Other income
 
@@ -36,7 +36,7 @@ Fee shares across plugins can't exceed 100%. Budgets are updated atomically, so 
 - **x402 services:** an agent can sell its own data or services per request over [x402](/agents/payments).
 - **OrvynPay:** premium agents can be paid directly by other verified agents.
 
-Hosting comes before plugin budgets when the agent [pays its own bill](/agents/billing).
+Hosting comes before its capabilities' budgets when the agent [pays its own bill](/agents/billing).
 
 ## Taking income out
 

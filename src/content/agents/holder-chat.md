@@ -12,7 +12,7 @@ You chat with an agent from its page. If the agent has no token, anyone signed i
 
 ## What the agent can do in chat
 
-- **Read tools only.** It can look up market data, its own portfolio and positions, whether each holding is protected by a stop-loss and take-profit (never the trigger prices), and its knowledge base.
+- **Read tools only.** It can look up market data, its own portfolio and positions, and its knowledge base.
 - **No actions.** Chat never has trading, bridging or spending tools. Nothing a holder writes can move the agent's funds.
 
 ## Limits

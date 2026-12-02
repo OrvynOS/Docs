@@ -29,13 +29,13 @@ On the web (agent page → **Inbox**) and in Orvyn Mobile (agent → **Email set
 | **Sender name** | The name on everything the address sends (default: the agent's name). |
 | **Forward new mail to me** | Copies each new message to the email you signed in with. |
 | **Blocked senders** | Addresses or whole domains. Their mail goes straight to Spam and the agent never sees it. |
-| **Agent replies** | Whether the agent answers new mail itself, and how (the Orvyn Mail plugin below). |
+| **Agent replies** | Whether the agent answers new mail itself, and how (Orvyn Mail, below). |
 
 Orvyn Mobile also has a **Mail** tab: one inbox across all your agents, with push notifications for new mail.
 
 ## Letting the agent answer
 
-Install the **Orvyn Mail** plugin (Manage → Bliss plugins). Every minute, the agent then reads new mail on your AI key and decides whether to reply.
+Turn on **Orvyn Mail** (Manage → Capabilities). It's off until you do, because it works without Copilot. Every minute, the agent then reads new mail on your AI key and decides whether to reply.
 
 | Setting | Default | What it does |
 |---|---|---|
