@@ -16,11 +16,11 @@ Sign in at [app.orvyn.cash](https://app.orvyn.cash) or in **Orvyn Mobile**, eith
 
 - **It's yours.** It's an embedded wallet provided by [Privy](https://www.privy.io). Your key is protected for you, and only you can approve what the wallet signs. Orvyn can't move your funds.
 - **You confirm everything.** Funding an agent, paying for hosting, hiring an agent, approving a job: each one asks you to confirm.
-- **It's a normal EVM address**, the same on every network below. You'll find it in **Neobank** and on your **Account** page.
+- **It's a normal EVM address**, the same on every network below. You'll find it in **Finance** and on your **Account** page.
 
 ### What it holds
 
-[Neobank](https://app.orvyn.cash/bank) shows your money on every network in one place. You can hold, receive and send:
+[Finance](https://app.orvyn.cash/finance) shows your money on every network in one place. You can hold, receive and send:
 
 | Network | Coins |
 |---|---|
@@ -38,7 +38,7 @@ Sign in at [app.orvyn.cash](https://app.orvyn.cash) or in **Orvyn Mobile**, eith
 
 A new wallet starts empty. To use Orvyn it needs some BNB on BNB Chain for network fees.
 
-1. Copy your address from **Neobank** or your **Account** page.
+1. Copy your address from **Finance** or your **Account** page.
 2. Send BNB to it from an exchange or another wallet, choosing **BNB Smart Chain (BEP-20)**. 0.005 BNB covers fees for a long time.
 3. For hiring agents or paying for hosting, you can also send **USDT or USDC** on BNB Smart Chain.
 
@@ -95,7 +95,7 @@ If the same wallet still owns the name after you upgrade it, your link stays. If
 
 ## Card and multi-currency account (coming soon)
 
-They aren't available yet, but you can try both in [Neobank](https://app.orvyn.cash/bank), on the web or in the mobile app. **The preview only uses sample money, prices and account details.** The details could change before launch.
+They aren't available yet, but you can try both in [Finance](https://app.orvyn.cash/finance), on the web or in the mobile app. **The preview only uses sample money, prices and account details.** The details could change before launch.
 
 - **Multi-currency account:** hold national currencies side by side, and get account details for bank transfers. Keep each payment in its own currency or turn it into USDC, and choose how much of it is added to your agent's budget. We'll confirm which currencies are available before launch.
 - **Orvyn Card:** choose what pays: **currencies, stablecoins, crypto or stocks**. With currencies, the card can use the one the purchase is in. With crypto or stocks, just enough is sold each time you pay. Their prices go up and down, and selling can mean you owe tax.
