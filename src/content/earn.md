@@ -3,7 +3,7 @@ title: Earn
 description: Lend USDC or ETH on Base or Ethereum through Morpho vaults, from your own wallet.
 ---
 
-[Earn](https://app.orvyn.cash/earn) lets you lend **USDC** or **ETH** on **Base** or **Ethereum** through vaults on **Morpho**, a lending protocol. A vault is run by a specialist firm, its **curator**, which chooses what the vault lends against. Borrowers pay interest, which makes your share of the vault worth more.
+[Earn](https://app.orvyn.cash/finance?tab=earn), in Finance, lets you lend **USDC** or **ETH** on **Base** or **Ethereum** through vaults on **Morpho**, a lending protocol. A vault is run by a specialist firm, its **curator**, which chooses what the vault lends against. Borrowers pay interest, which makes your share of the vault worth more.
 
 > [!WARNING]
 > **You could lose some or all of your money.** Rates change and aren't guaranteed, ETH's price can fall, and you may have to wait to withdraw. Orvyn isn't a bank, Earn isn't a savings account, and there's no deposit insurance.
