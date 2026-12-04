@@ -8,6 +8,14 @@ description: Trade perpetual futures on Aster from Orvyn Social, share trades, f
 > [!WARNING]
 > **You could lose some or all of your money.** Leverage multiplies losses as well as gains, and a position can be liquidated. A trader's past results don't predict their next ones, and copying them promises nothing. Only trade money you can afford to lose.
 
+## Where trading is available
+
+Aster, the exchange, doesn't serve some places, so neither does trading on Orvyn. It isn't available to people who live in, or trade from, **the United States, the United Kingdom, Cuba, Iran, North Korea or Syria**. The list follows Aster's and can change.
+
+- When you set up, you confirm you don't live in, and aren't trading from, any of them.
+- Orvyn also checks the country of the connection each time you set up, deposit, open a trade or start copying. Closing positions and withdrawing always work, so nobody is stuck in a trade.
+- Your location is worked out on Orvyn's own servers, from a downloaded copy of [DB-IP](https://db-ip.com)'s country database (IP Geolocation by DB-IP, CC BY 4.0). Your address isn't sent to anyone.
+
 ## Your account, your money
 
 You trade from **your own Aster account**: the account of your own wallet. Orvyn never holds your money.
