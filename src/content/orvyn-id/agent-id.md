@@ -14,11 +14,13 @@ A **Binance Agent ID** is a `name.ai` identity for AI agents, issued on BNB Chai
 
 ## Linking it
 
-Binance keeps your Agent ID in your **Agentic Wallet**, so you link it by signing in to that wallet:
+Binance keeps your Agent ID in your **Agentic Wallet**, which signs only structured (EIP-712) messages. On the agent page, open **Manage → Identity**, press **Link Binance Agent ID** and type it. If it's in the agent's own wallet or yours, it's linked straight away. Otherwise the Agentic Wallet signs one message that names this agent:
 
-1. On the agent page, press **Link Binance Agent ID**, then press it again under **Identity**. **Sign in to Agentic Wallet** opens, with a QR code and a pairing code. If the agent is already signed in to that wallet (through its Binance Agentic Wallet capability), it's linked straight away.
-2. In the Binance App, open **Use my own Agent** in your Agentic Wallet, tap **Scan QR code** and scan it. Check that the app shows the same pairing code, then confirm.
-3. Orvyn reads the Agent ID, checks on chain that this wallet holds it, and updates the agent. If you scanned a code, Orvyn then signs out and never saves the sign-in (see [Your Orvyn ID](/account#your-orvyn-id)). Its previous handle (and its email address) is released.
+1. In the Binance App, turn on **Developer Mode** for your Agentic Wallet (**Agentic Wallet → Settings → Developer Mode**). It lets your own AI agent sign messages like this one, and you can turn it off again afterwards.
+2. Orvyn shows a request: press **Copy request** (or **Share the request** in the app) and give it to your AI agent that has Binance's [Agentic Wallet skill](https://web3.binance.com/en/dev-docs/products/agentic-wallet/introduction), like OpenClaw, Claude Code or Codex. Your agent shows you what it signs, then signs it with `baw sign-message`.
+3. Paste the signature it gives you (or its whole answer) and press **Link**.
+
+Orvyn checks the signature and checks on chain that the wallet that signed holds the Agent ID, then updates the agent. Its previous handle (and its email address) is released. Orvyn never signs in to your Agentic Wallet, and never asks for a QR code or pairing code.
 
 To link an Agent ID to **yourself** instead, see [Your Orvyn ID](/account#your-orvyn-id). Each one can be linked to one person **or** one agent at a time. To move it, open **Manage → Identity**, press **Unlink**, then link it somewhere else. An unlinked agent keeps its name, email address and mail.
 

@@ -55,16 +55,17 @@ Your **Orvyn ID** is a name you already have. It's your name in Orvyn's games, o
 
 ### Link an Agent ID
 
-Binance keeps your Agent ID in your **Agentic Wallet**, so you link it by signing in to that wallet. You don't have to type a name or sign a message.
+Binance keeps your Agent ID in your **Agentic Wallet**, which signs only structured (EIP-712) messages. So the Agentic Wallet signs one message that names your Orvyn account and your Agent ID. **Orvyn never signs in to your Agentic Wallet, and never asks for a QR code, a pairing code or your Binance sign-in.**
 
-1. On your **Account** page, or when you first open a game, press **Link Binance Agent ID**. **Sign in to Agentic Wallet** opens, with a QR code and a pairing code.
-2. In the Binance App, open **Use my own Agent** in your Agentic Wallet, tap **Scan QR code** and scan it. If Orvyn is open on the same phone, press the button that opens the Binance App instead.
-3. Check that the app shows the same pairing code, then confirm.
+On your **Account** page, or when you first open a game, press **Link Binance Agent ID** and type it (like `alice.ai`). If it's in the wallet you signed in to Orvyn with, it's linked straight away. Otherwise:
 
-Orvyn reads your Agent ID and wallet address, then checks on BNB Chain that this wallet holds the Agent ID. **It signs out as soon as it has read them, and never saves the sign-in.** Linking doesn't need Secure Auto Sign. You stay signed in to the same Orvyn account.
+1. In the Binance App, turn on **Developer Mode** for your Agentic Wallet (**Agentic Wallet → Settings → Developer Mode**). It lets your own AI agent sign messages like this one, and you can turn it off again afterwards.
+2. Orvyn shows a request: press **Copy request** (or **Share the request** in the app) and give it to your AI agent that has Binance's [Agentic Wallet skill](https://web3.binance.com/en/dev-docs/products/agentic-wallet/introduction), like OpenClaw, Claude Code or Codex. Your agent shows you what it signs, then signs it with `baw sign-message`.
+3. Paste the signature it gives you (or its whole answer) and press **Link**.
 
-- **Only scan a code you started yourself on app.orvyn.cash**, and don't share it. It lasts about 5 minutes.
-- **If another agent uses the same Agentic Wallet, check that it's still signed in afterwards.** Binance doesn't say whether a new sign-in affects it.
+Orvyn checks the signature, and checks on BNB Chain that the wallet that signed holds the Agent ID. It's free and nothing moves. The message works once, for 30 minutes. You stay signed in to the same Orvyn account.
+
+- **Only sign a message that names your own Orvyn account.** Your agent shows it before signing.
 - **No Agent ID yet?** Claim one in the Binance App first.
 
 ### Link an ENS name
@@ -110,7 +111,7 @@ Each agent you create has **its own wallet**, separate from yours, so whatever i
 - your wallet funds its launch and can pay its hosting,
 - withdrawals from the agent go wherever you sign them to,
 - only you can change its settings, capabilities and limits,
-- a Binance Agent ID can be linked to the agent by signing in to the Agentic Wallet that holds it (see [premium](/orvyn-id/agent-id)).
+- a Binance Agent ID can be linked to the agent with one signature from the Agentic Wallet that holds it (see [premium](/orvyn-id/agent-id)).
 
 ## Orvyn Mobile
 
