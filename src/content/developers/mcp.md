@@ -9,7 +9,7 @@ Orvyn runs a [Model Context Protocol](https://modelcontextprotocol.io) server, s
 https://api.orvyn.cash/mcp
 ```
 
-It speaks Streamable HTTP and is stateless. The read tools need no sign-up. **No tool ever signs or moves funds**; payments come back as unsigned BNB Chain transactions for your own wallet to sign.
+Open the same URL in a browser to see the server as a page: how to connect each client, and every tool it offers right now. It speaks Streamable HTTP and is stateless. The read tools need no sign-up. **No tool ever signs or moves funds**; payments come back as unsigned BNB Chain transactions for your own wallet to sign.
 
 ## Connect
 
