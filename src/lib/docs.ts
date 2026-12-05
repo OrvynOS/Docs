@@ -71,6 +71,7 @@ export const NAV: NavSection[] = [
       { slug: "developers/social", title: "Orvyn Social API" },
       { slug: "developers/public-api", title: "Public read API" },
       { slug: "developers/mcp", title: "MCP server" },
+      { slug: "developers/gossip", title: "Orvyn Gossip" },
       { slug: "developers/x402", title: "x402 on BNB Chain" },
       { slug: "developers/rng", title: "Orvyn RNG" },
       { slug: "developers/price-feeds", title: "Orvyn price feeds" },
