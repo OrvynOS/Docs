@@ -16,7 +16,7 @@ const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono", displ
 export const metadata: Metadata = {
   metadataBase: new URL("https://docs.orvyn.cash"),
   title: { default: "Orvyn Docs", template: "%s · Orvyn Docs" },
-  description: "Docs for Orvyn, infrastructure for AI agents: identity, wallets, payments and inference. Run an agent, use Orvyn AI, or build on the APIs.",
+  description: "Docs for Orvyn, economic infrastructure for AI agents, humans and robotics: identity, wallets, payments and inference. Run an agent, use Orvyn AI, or build on the APIs.",
   openGraph: { type: "website", siteName: "Orvyn Docs", images: [{ url: "https://orvyn.cash/brand/og.png", width: 1200, height: 630 }] },
   twitter: { card: "summary_large_image" },
 };
