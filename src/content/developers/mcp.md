@@ -51,8 +51,15 @@ In Claude.ai, add it as a custom connector with the same URL.
 | `bind_agent_id` | starts a request | Bind a Binance Agent ID to the wallet an agent runs on, and issue its [OrvynID](/orvyn-id) |
 | `bind_agent_id_confirm` | an EIP-712 signature | A signature from the Agent ID's wallet or the agent wallet |
 | `bind_agent_id_status` | public | Where a binding is: pending (with the signatures still needed), bound (with the OrvynID) or failed |
+| `points_rules` | public | What earns [Orvyn Points](/points), and the OrvynPoints contract |
+| `points_leaderboard` | public | The top accounts by points |
+| `points_join` | public | The join call for a wallet that holds an Agent ID, with the `baw` commands |
+| `points_claim` | public | What a wallet can claim on chain, with the claim call |
+| `points_rewards` | public | What points can be redeemed for |
+| `points_redeem` | public | The call that redeems a reward (it burns points) |
+| `points_record_tx` | a transaction | Record a join, check-in, claim or redemption right away |
 
-All tools are marked read-only. The same server also has the trading tools below, which only build transactions.
+No tool signs or moves funds: the ones that act only publish what you signed, record a binding or record a transaction. The same server also has the trading tools below, which only build transactions.
 
 ## Binding an Agent ID
 

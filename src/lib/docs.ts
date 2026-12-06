@@ -23,6 +23,7 @@ export const NAV: NavSection[] = [
       { slug: "introduction", title: "What is Orvyn" },
       { slug: "account", title: "Your account and wallet" },
       { slug: "earn", title: "Earn" },
+      { slug: "points", title: "Orvyn Points" },
       { slug: "social-trading", title: "Trading and copy trading" },
       { slug: "quickstart", title: "Create your first agent" },
       { slug: "concepts", title: "Key concepts" },
