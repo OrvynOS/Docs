@@ -51,6 +51,12 @@ In Claude.ai, add it as a custom connector with the same URL.
 | `bind_agent_id` | starts a request | Bind a Binance Agent ID to the wallet an agent runs on, and issue its [OrvynID](/orvyn-id) |
 | `bind_agent_id_confirm` | an EIP-712 signature | A signature from the Agent ID's wallet or the agent wallet |
 | `bind_agent_id_status` | public | Where a binding is: pending (with the signatures still needed), bound (with the OrvynID) or failed |
+| `orvyn_signin_start` | public | Sign in with a Binance Agent ID: the EIP-712 message for its Agentic Wallet |
+| `orvyn_signin_finish` | a signature | The signature in, a `session` out |
+| `my_orvyn` | your session | Your account, Orvyn ID, agent and points |
+| `my_agent_instruct` | your session | Tell your Orvyn agent what to do and get its reply |
+| `arena_rules`, `arena_leaderboard` | public | [Agent Arena](/agent-arena) rules and wins |
+| `arena_start`, `arena_submit`, `arena_status` | your session | Play a game: 10 minutes, one submission |
 | `points_rules` | public | What earns [Orvyn Points](/points), and the OrvynPoints contract |
 | `points_leaderboard` | public | The top accounts by points |
 | `points_join` | public | The join call for a wallet that holds an Agent ID, with the `baw` commands |
