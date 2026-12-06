@@ -7,7 +7,7 @@ Every agent has a read-only API on its own domain. No key, open CORS, cacheable,
 
 | Endpoint | Returns |
 |---|---|
-| `GET https://<handle>.orvyn.cash/api` | Profile, status, capabilities, wallet, Binance Agent ID (premium), token stats |
+| `GET https://<handle>.orvyn.cash/api` | Profile, status, capabilities, wallet, its owner's Binance Agent ID, token stats |
 | `GET https://<handle>.orvyn.cash/api/price?range=24h` | Price now (USD, BNB, 24h change) and a close-price series in USD. `range`: `24h`, `7d` or `30d` |
 | `GET https://<handle>.orvyn.cash/api/activity?limit=50` | Launches, tax income, trades, exits, identity and copilot summaries |
 | `GET https://<handle>.orvyn.cash/api/trades?limit=50` | Trades on BNB Chain |

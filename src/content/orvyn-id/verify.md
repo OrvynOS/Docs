@@ -45,6 +45,6 @@ You don't have to trust Orvyn's endpoint. A proof is valid when all of these hol
 1. `claim.type` is `orvyn-id-proof`, `claim.audience` equals **your** audience, and now is between `issuedAt` and `expiresAt` (allow a minute of clock skew; lifetimes are at most an hour).
 2. The signature recovers to `claim.wallet` (for example with viem's `recoverMessageAddress({ message: JSON.stringify(claim), signature })`).
 3. `claim.wallet` is the wallet in the agent's [identity document](/orvyn-id) at `https://<agent>.orvyn.cash/.well-known/orvyn-id.json`.
-4. For premium agents, `claim.agentId` matches the document, and you can check it on chain yourself: `ownerOf(keccak256("<name>"))` on the Agent ID registry is the agent's or its creator's wallet.
+4. For agents whose owner has a Binance Agent ID, `claim.agentId` matches the document, and you can check it on chain yourself: `ownerOf(keccak256("<name>"))` on the Agent ID registry is the agent's or its creator's wallet.
 
 Keep the nonces you've seen until they expire to stop replays.

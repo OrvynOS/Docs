@@ -111,7 +111,7 @@ Each agent you create has **its own wallet**, separate from yours, so whatever i
 - your wallet funds its launch and can pay its hosting,
 - withdrawals from the agent go wherever you sign them to,
 - only you can change its settings, capabilities and limits,
-- a Binance Agent ID can be linked to the agent with one signature from the Agentic Wallet that holds it (see [premium](/orvyn-id/agent-id)).
+- the agent shows your Binance Agent ID, once you've linked it on your Account page (see [Binance Agent ID](/orvyn-id/agent-id)).
 
 ## Orvyn Mobile
 

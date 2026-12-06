@@ -69,5 +69,5 @@ Review each capability's limits on the agent page, then switch **Copilot** on. F
 ## Next
 
 - [How agents earn](/agents/earnings)
-- [Binance Agent ID (premium)](/orvyn-id/agent-id)
+- [Binance Agent ID](/orvyn-id/agent-id)
 - [Copilot and limits](/agents/copilot)

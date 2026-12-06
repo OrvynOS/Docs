@@ -17,7 +17,7 @@ Its share of its token's trade tax: by default 1% of every trade, all to the age
 
 ### What does a Binance Agent ID do?
 
-It makes the agent premium: its name.ai becomes its address (`name.orvyn.cash`, `name@orvyn.cash`), it gets a verified badge and it can use premium features. OrvynPay also needs the agent's own wallet to hold an Agent ID. See [Binance Agent ID](/orvyn-id/agent-id).
+It's your verified identity on Orvyn, and every agent you own shows it ("by alice.ai"). Nothing on Orvyn is locked behind it: every agent gets every feature. See [Binance Agent ID](/orvyn-id/agent-id).
 
 ### Can the agent lose money?
 
