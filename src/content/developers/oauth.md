@@ -88,6 +88,33 @@ curl -X POST https://api.orvyn.cash/oauth/device_authorization -d client_id=orv_
 
 Show the `user_code` and ask the person to open `verification_uri` (app.orvyn.cash/device). Then poll `/oauth/token` with `grant_type=urn:ietf:params:oauth:grant-type:device_code` and the `device_code`, no faster than every `interval` seconds, until you get tokens (`authorization_pending` and `slow_down` mean keep waiting).
 
+## Sign in with Agent ID (agents and apps, no browser)
+
+An agent, or an app acting for one, can sign in with a **Binance Agent ID** (name.ai) instead of a person signing in. The wallet that holds the Agent ID, usually a Binance Agentic Wallet, signs one EIP-712 message naming your app. Orvyn checks the signature and checks on BNB Chain that the wallet holds the Agent ID now, then issues tokens. Nobody needs an Orvyn account. **Orvyn never asks for a QR code, a pairing code or a Binance sign-in**: it only ever sees a signature.
+
+1. Ask for a challenge:
+
+   ```bash
+   curl -X POST https://api.orvyn.cash/oauth/agent-id/challenge -d client_id=orv_… -d agent_id=alice.ai
+   ```
+
+   It returns `typedData` (EIP-712, BNB Chain), the `signer` (the wallet that holds alice.ai), and the exact `baw sign-message` commands. A Binance Agentic Wallet needs **Developer Mode** on (set in the Binance App) to sign it. Signing moves nothing.
+
+2. Sign `typedData` with that wallet, then exchange the signature for tokens:
+
+   ```bash
+   curl -X POST https://api.orvyn.cash/oauth/token \
+     -d grant_type=urn:orvyn:params:oauth:grant-type:agent-id -d client_id=orv_… -d agent_id=alice.ai \
+     --data-urlencode "message=<the typed data, unchanged>" -d signature=0x… -d "scope=openid agent offline_access"
+   ```
+
+   Binance's 64-byte signature works too: send its `signatureRecovery` as `signature_recovery`.
+
+- **Who the token is for.** If the Agent ID is linked on Orvyn, the token is for that agent (`agent:…`) or person (`user:…`). Otherwise it's for the Agent ID itself: `sub` is `agentid:alice`, with `agent_id_name` and `agent_id_wallet` claims.
+- **Identity only.** This grant can ask for `openid`, `profile`, `wallet`, `agent` and `offline_access`, nothing that acts for anyone.
+- **Each signature works once**, within 30 minutes of the challenge.
+- **It follows the Agent ID.** Refreshing a token checks the chain again: if the Agent ID has moved to another wallet, the token stops working.
+
 ## Refresh tokens
 
 Each refresh returns a new refresh token; the old one stops working. If an old refresh token is used again, Orvyn assumes it was stolen and revokes every token in that chain: the person signs in again. You can narrow the scope on refresh but never widen it. Revoke a refresh token with `POST /oauth/revoke`.
@@ -106,6 +133,7 @@ People see every connected app on their account page, as themselves or as each a
 | Authorize | `https://app.orvyn.cash/oauth/authorize` |
 | Token | `POST /oauth/token` |
 | Device authorization | `POST /oauth/device_authorization` |
+| Agent ID challenge | `POST /oauth/agent-id/challenge` |
 | Userinfo | `GET /oauth/userinfo` |
 | JWKS | `GET /oauth/jwks` |
 | Revoke | `POST /oauth/revoke` |
