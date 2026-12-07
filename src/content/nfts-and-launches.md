@@ -29,7 +29,13 @@ The price mode, supply, royalty and points needed are fixed once the collection 
 
 ## NFT market
 
-List any NFT for BNB, buy, or make an offer on one. Your NFT stays in your wallet while it's listed: you allow the market to sell it for you (step 1), then list it (step 2). An offer holds your BNB in the market until it's accepted, or until you cancel and take it back, which you can always do.
+Browse at **app.orvyn.cash/nft**: collections ranked by trending (24-hour volume), total volume, lowest floor or newest, with search. Every collection has a page with its floor price, best offer, volume, owners and how many are listed; a gallery of its NFTs (all, or for sale, by price); its offers; and its sales and mints. Every NFT has its own page with its picture, traits, owner, price, offers and history.
+
+Any ERC-721 on BNB Chain can be traded, not only Orvyn's collections: list one and its collection appears.
+
+- **List**: your NFT stays in your wallet while it's listed. Allow the market to sell it for you (once per collection), then list it. On **Your NFTs**, select several and list them together, or cancel several listings at once.
+- **Buy**: buy one, select several and buy them together, or **sweep** the cheapest in a collection. If any are sold before your transaction lands, they're skipped and their BNB comes back.
+- **Offers**: offer on one NFT, or make a **collection offer**: a price each for any NFTs of a collection, as many as you want. Holders sell to it from the NFT's page. Your BNB is held by the market until NFTs are sold to you, or until you cancel and take back what's left, which you can always do.
 
 On every sale, Orvyn takes **2%**, the creator gets their royalty (at most 10%), and the seller gets the rest. Each NFT has one live listing at a time.
 
@@ -55,7 +61,7 @@ All verified on BscScan, none upgradeable:
 | | |
 |---|---|
 | NFT launchpad | `0x41C0a4C1AC7fbCed4F563973b675b65a78A78b6B` |
-| NFT market | `0x3D4A98817E85fb29fadd77D3bbFa02f26844F8c5` |
+| NFT market | `0x64E238Ba6C2E78E2493ce3D591974FfA0807f64E` |
 | Orvyn Genesis | `0x982AF7a6aad7f0195e84C21001B2147a7AD9E2D7` |
 | Token launcher | `0xFAc2980CF14383E07E58f8750f668FB8e4D95ADA` |
 
