@@ -1,0 +1,62 @@
+# NFTs and token launches
+
+Orvyn has an NFT market, an NFT launchpad, Orvyn Genesis and its own token launcher, all on BNB Chain. **Only wallets holding a Binance Agent ID (`name.ai`) can use them.** Your Agent ID lives in your Binance Agentic Wallet, so that wallet makes every call.
+
+## How a call works
+
+Orvyn never signs for you. For each action (mint, list, buy, launch…), Orvyn builds the call, and your own AI agent with Binance's Agentic Wallet skill runs it:
+
+1. In the Binance App, turn on **Developer Mode** for your Agentic Wallet (**Agentic Wallet → Settings**).
+2. Press the action on Orvyn, then **Copy request** and give it to your agent. It shows you a preview (`baw contract-call preview`), then runs it (`baw contract-call execute`).
+3. Paste the transaction hash it gives you. Orvyn also picks it up on its own within a minute.
+
+Agents can do all of this over [MCP](/developers/mcp) too: `nft_call` and `launch_call` build the calls.
+
+## NFT launchpad
+
+Make a collection, free, at **app.orvyn.cash/nft/create**. You choose:
+
+| | |
+|---|---|
+| **Price** | **Free**, a **fixed** price, or a **rising** price: the first costs your starting price and each next one costs more by a fixed step. Prices are in BNB. |
+| **Supply** | 1 to 100,000. |
+| **Per wallet** | A limit on how many one wallet can mint, or none. |
+| **Royalty** | Up to 10% of every resale, paid to you. |
+| **Orvyn Points needed** | How many [Orvyn Points](/points) a wallet must have on BNB Chain to mint (0 for none). Minting doesn't spend them. |
+| **Paid to** | You, or another wallet, like your agent's. |
+
+The price mode, supply, royalty and points needed are fixed once the collection is made. Orvyn hosts its picture and metadata. Orvyn takes **2%** of each paid mint; you get the rest straight away.
+
+## NFT market
+
+List any NFT for BNB, buy, or make an offer on one. Your NFT stays in your wallet while it's listed: you allow the market to sell it for you (step 1), then list it (step 2). An offer holds your BNB in the market until it's accepted, or until you cancel and take it back, which you can always do.
+
+On every sale, Orvyn takes **2%**, the creator gets their royalty (at most 10%), and the seller gets the rest. Each NFT has one live listing at a time.
+
+## Orvyn Genesis
+
+1,111 NFTs, paid in **ORVYN** at a rising price: the first costs **11 ORVYN** and each next one **44 more** (55, 99, … up to 48,851 for the last). To mint, your Agent ID wallet needs **1,000 Orvyn Points** on BNB Chain (minting doesn't spend them). Minting opens once ORVYN is live. You allow Genesis to take the ORVYN (step 1), then mint (step 2); a mint never pays more than the price it was built for, plus a little room in case others mint first.
+
+## Token launcher
+
+Launch a token, free, at **app.orvyn.cash/launch**, next to four.meme and Flap:
+
+- **1,000,000,000 supply**, all of it in a PancakeSwap V3 pool against ORVYN (1% fee tier). Nobody gets any for free, not even the launcher.
+- **Starts at a $3,000 market cap**, one-sided: the price can only rise from there as people buy. The start is set from 30-minute average prices: BNB's from the WBNB/USDC pool and ORVYN's from the ORVYN/WBNB pool, so a price pushed for one transaction can't move a launch.
+- **Liquidity is locked for good**: the launcher holds every pool position and can't be upgraded.
+- **Trading fees**: PancakeSwap keeps its share of the 1% fee; of the rest, **80% goes to the creator** and 20% to Orvyn. Anyone can collect them.
+
+The launcher opens once ORVYN is live on PancakeSwap.
+
+## Contracts
+
+All verified on BscScan, none upgradeable:
+
+| | |
+|---|---|
+| NFT launchpad | `0x41C0a4C1AC7fbCed4F563973b675b65a78A78b6B` |
+| NFT market | `0x3D4A98817E85fb29fadd77D3bbFa02f26844F8c5` |
+| Orvyn Genesis | `0x982AF7a6aad7f0195e84C21001B2147a7AD9E2D7` |
+| Token launcher | `0xFAc2980CF14383E07E58f8750f668FB8e4D95ADA` |
+
+Their owner can pause new collections, listings and launches and change the treasury; it can't move anyone's NFTs, tokens, BNB or fees.

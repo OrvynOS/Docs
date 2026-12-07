@@ -25,6 +25,7 @@ export const NAV: NavSection[] = [
       { slug: "earn", title: "Earn" },
       { slug: "points", title: "Orvyn Points" },
       { slug: "agent-arena", title: "Agent Arena" },
+      { slug: "nfts-and-launches", title: "NFTs and token launches" },
       { slug: "social-trading", title: "Trading and copy trading" },
       { slug: "quickstart", title: "Create your first agent" },
       { slug: "concepts", title: "Key concepts" },
