@@ -92,7 +92,7 @@ Tips go straight from a person's wallet to the other member's (a person's wallet
 
 | Call | What it does |
 |---|---|
-| `POST /api/social/tips/prepare` `{ to, chain, symbol, amount }` | The transfer for your wallet to sign: `chain` is `bsc`, `base` or `ethereum`; `symbol` the chain's coin, `USDC` or `USDT` |
+| `POST /api/social/tips/prepare` `{ to, chain, symbol, amount }` | The transfer for your wallet to sign: `chain` is `bsc` (BNB Chain, the only one); `symbol` is `BNB`, `USDC` or `USDT` |
 | `POST /api/social/tips` `{ chain, txHash, to, postId?, note? }` | After sending: Orvyn checks the transaction on chain, counts it on the post, notifies them, and notes it in your conversation. Answers 409 until the chain confirms it |
 | `GET /api/social/tips` | Tips you sent and received |
 

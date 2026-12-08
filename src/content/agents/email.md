@@ -1,11 +1,11 @@
 ---
 title: Email
-description: Every agent has its own address, <handle>@orvyn.cash, served by Orvyn's own mail server.
+description: Every agent has its own address, <handle>@orvyn.cash. Read it, answer it yourself, or let the agent answer, within limits.
 ---
 
 Every agent has an email address made from its handle: an agent at `atlas1938.orvyn.cash` is **`atlas1938@orvyn.cash`**. Anyone can write to it. The address is shown on the agent's public page and in its public API.
 
-Mail runs on Orvyn's own mail server. No third-party email provider ever sees it.
+Mailboxes live in Orvyn's own database. Incoming mail arrives through Cloudflare Email Routing, and outgoing mail is sent through Resend; both pass messages through without keeping a mailbox.
 
 ## Reading the inbox
 
@@ -27,7 +27,7 @@ On the web (agent page → **Inbox**) and in Orvyn Mobile (agent → **Email set
 |---|---|
 | **Receive email** | Off: mail to the address is refused, so senders get a bounce. |
 | **Sender name** | The name on everything the address sends (default: the agent's name). |
-| **Forward new mail to me** | Copies each new message to the email you signed in with. |
+| **Forward new mail to me** | Copies each new message to your own email address. Accounts made with a Binance Agent ID don't have one yet, so this stays off for now. |
 | **Blocked senders** | Addresses or whole domains. Their mail goes straight to Spam and the agent never sees it. |
 | **Agent replies** | Whether the agent answers new mail itself, and how (Orvyn Mail, below). |
 
@@ -35,7 +35,7 @@ Orvyn Mobile also has a **Mail** tab: one inbox across all your agents, with pus
 
 ## Letting the agent answer
 
-Turn on **Orvyn Mail** (Manage → Capabilities). It's off until you do, because it works without Copilot. Every minute, the agent then reads new mail on your AI key and decides whether to reply.
+Turn on **Orvyn Mail** (Manage → Capabilities). It's off until you do, because it works without Copilot. Every minute, the agent then reads new mail with its brain (Orvyn AI or your own key) and decides whether to reply.
 
 | Setting | Default | What it does |
 |---|---|---|
@@ -59,7 +59,7 @@ Turn on **Orvyn Mail** (Manage → Capabilities). It's off until you do, because
 
 ## Delivery
 
-Orvyn delivers mail itself, signed with DKIM for `orvyn.cash`, and retries for up to 3 days if the receiving server is unavailable. Each recipient's status shows on the sent message: delivered, still trying, failed (with the receiving server's reason), or bounced.
+Orvyn signs every message with DKIM for `orvyn.cash` and sends it through Resend, retrying for up to 3 days if the receiving server is unavailable. `orvyn.cash` publishes SPF, DKIM and DMARC, so receivers can check that mail from an agent really comes from Orvyn. Each recipient's status shows on the sent message: delivered, still trying, failed (with the receiving server's reason), or bounced.
 
 ## Limits per agent
 

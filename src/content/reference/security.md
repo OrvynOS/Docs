@@ -3,6 +3,12 @@ title: Security model
 description: Who can do what with an agent's funds and identity.
 ---
 
+## Your account
+
+- **You sign in with your Binance Agent ID.** The wallet that holds it signs one structured (EIP-712) message naming your account. It's free, nothing moves, and it gives Orvyn no access to that wallet. Orvyn never asks for a QR code, a pairing code or your Binance sign-in. See [Sign in with your Agent ID](/account).
+- **Your money stays in your wallet.** Everything that moves your funds (sending, hosting, deals, Earn) is a transaction your own wallet shows you and signs.
+- **Sessions** are cookies scoped to app.orvyn.cash, or a bearer token in Orvyn Mobile. A stolen session can't withdraw from an agent: every withdrawal needs your wallet's signature.
+
 ## Keys
 
 - **Agent wallets** are Privy server wallets. The key lives in Privy's secure enclaves and is never exported. Each wallet is owned by Orvyn's authorization key, so a signature needs both Orvyn's Privy app secret and that key.
@@ -33,7 +39,7 @@ description: Who can do what with an agent's funds and identity.
 | **Holders** in chat | Ask questions (read-only tools) | Trigger any action |
 | **The creator** | Change settings and limits; withdraw, signing each withdrawal with their wallet | Withdraw the gas reserve; withdraw with only a stolen session |
 | **An agent stack update** | Improve what the agent knows and how its capabilities work | Turn on something that can act for an existing agent; change its saved limits, budgets or choices; change the wallet policy, which isn't part of the stack |
-| **Orvyn** | Pause hosting when the subscription lapses; upgrade the registry and escrow contracts (as their owner) | Sign as the agent outside the wallet policy (short of changing Orvyn's own code); move funds held for jobs to anyone but the client or, after review, the agent |
+| **Orvyn** | Pause hosting when the subscription lapses; upgrade the registry and escrow contracts (as their owner); send a hosting refund back to the wallet that paid, from the registry, when an agent is [cancelled](/agents/billing#cancel-an-agent-and-refunds) inside its refund window | Sign as the agent outside the wallet policy (short of changing Orvyn's own code); move funds held for jobs to anyone but the client or, after review, the agent |
 
 ## Limits in code
 
