@@ -1,59 +1,48 @@
 ---
 title: Earn
-description: Lend USDC or ETH on Base or Ethereum through Morpho vaults, from your own wallet.
+description: Lend USDT, USDC or BNB on BNB Chain through Aave, Venus or Lista, from your own wallet. Orvyn never holds your money and takes no fee.
 ---
 
-[Earn](https://app.orvyn.cash/finance?tab=earn), in Finance, lets you lend **USDC** or **ETH** on **Base** or **Ethereum** through vaults on **Morpho**, a lending protocol. A vault is run by a specialist firm, its **curator**, which chooses what the vault lends against. Borrowers pay interest, which makes your share of the vault worth more.
+[Earn](https://app.orvyn.cash/finance?tab=earn), in **Money**, lets you lend **USDT**, **USDC** or **BNB** on **BNB Chain** through three lending markets, straight from your own wallet:
 
-> [!WARNING]
-> **You could lose some or all of your money.** Rates change and aren't guaranteed, ETH's price can fall, and you may have to wait to withdraw. Orvyn isn't a bank, Earn isn't a savings account, and there's no deposit insurance.
+| | What it is | Markets on Orvyn |
+|---|---|---|
+| **Aave** (v3) | Aave's BNB Chain pool. You get aTokens that grow as interest comes in. | USDT, USDC, BNB |
+| **Venus** | BNB Chain's largest lending market (its core pool). You get vTokens. | USDT, USDC, BNB |
+| **Lista** | Curated vaults on Lista's lending (ERC-4626), run by Gauntlet and Lista. You get vault shares. | USDT (Gauntlet), USDC (Lista), BNB (Gauntlet x Lista) |
 
 ## How it works
 
-- **It's your wallet.** You approve each deposit and withdrawal in your own wallet. **Orvyn never holds the money.** Your vault shares, and the money you withdraw, can only go to that same wallet.
-- **Orvyn takes no fee.** Vaults can charge their own. The page shows each vault's fees, and Orvyn reads them again just before you deposit. The rates shown are after vault fees. Curators can change their fees later.
-- **Orvyn tries each deposit and withdrawal first**, without sending anything, so you find out about most problems before your wallet opens. If the vault's network can't be reached, deposits wait, but you can still withdraw an amount.
-- **A USDC deposit needs two approvals:** one to let the vault take exactly that much USDC, and one for the deposit.
-- **ETH vaults hold WETH**, a token worth exactly 1 ETH. When you deposit ETH, Orvyn first turns what you need into WETH (a third approval), using any WETH you already have first. About 0.0002 ETH on Base, or 0.003 ETH on Ethereum, stays in your wallet for network fees. When you withdraw, a second approval turns the WETH back into ETH.
-- **Network fees** are paid in ETH, on the vault's network. **On Ethereum they can be several dollars for each step**, so small amounts may cost more in fees than they earn. On Base they're usually cents.
+- **Your money stays yours.** Orvyn builds the calls and your wallet signs them. What you get back (aTokens, vTokens or vault shares) and what you withdraw only ever go to your own wallet. Orvyn has no contract of its own here.
+- **Orvyn takes no fee.** Rates are shown after each market's own fees: Aave and Venus take theirs from borrowers; Lista's vaults keep 10% of the interest.
+- **BNB:** Venus takes BNB as it is. Aave and Lista take WBNB (a token worth exactly 1 BNB), so a deposit first turns your BNB into WBNB, and a withdrawal turns it back. About 0.001 BNB stays in your wallet for network fees.
+- **Every deposit and withdrawal is tried on BNB Chain first**, without changing anything, so a market that can't take it (a full Lista vault, say) is caught before you sign.
+- **Withdrawals are always open**, whatever Orvyn's settings, as long as the market has the cash.
+- **For now, you can have up to $1,000 in Earn in total**, counting what it has earned. Orvyn's limit can't stop you using a market directly.
 
-**Deposits can be closed, but withdrawals are always open.** Each vault shows whether it's taking deposits. You accept the risks before your first deposit, and again when they change. For now, there's a limit on how much you can have in Earn across every vault, including what it has earned. ETH counts at its price at the time.
+## What you see
 
-## The vaults
-
-Each vault is separate, with its own loans, even when two share a name on different networks.
-
-| Vault | Lends | Networks | Curator | Fee today |
-| --- | --- | --- | --- | --- |
-| **Gauntlet USDC Prime** | USDC | Base, Ethereum | Gauntlet | None |
-| **Steakhouse Prime USDC** | USDC | Base, Ethereum | Steakhouse Financial | None |
-| **Grove x Steakhouse USDC** | USDC | Base | Steakhouse Financial | None |
-| **Steakhouse High Yield USDC** | USDC | Base, Ethereum | Steakhouse Financial | 5% of interest |
-| **Gauntlet USDC Frontier** | USDC | Ethereum | Gauntlet | None |
-| **Gauntlet WETH Balanced** | ETH | Base | Gauntlet | None |
-| **Gauntlet WETH Prime** | ETH | Ethereum | Gauntlet | None |
-| **Steakhouse Prime ETH** | ETH | Base, Ethereum | Steakhouse Financial | 5% of interest |
-
-"High Yield" and "Frontier" vaults lend against riskier collateral, for a higher rate.
-
-We checked every vault on its network, the first four on 1 and 2 December 2026 and the rest on 2 December 2026:
-
-- All were created by Morpho's official Vault V2 factory on their network, and lend the asset they say.
-- All have **permanently given up the controls that could stop people withdrawing or moving their shares**, and none has such a control set.
-- Adding a market, or raising the limit on one, needs notice: 7 days for most, 3 days for Steakhouse High Yield USDC and Gauntlet WETH Balanced.
-- Gauntlet needs 1 to 3 days' notice to change its fees. Steakhouse needs none.
-
-**More vaults don't always spread the risk.** Many lend against the same collateral, often in the same Morpho market. The Earn page shows what each one lends against now.
+Each market shows its **rate** (yearly, right now), its **size**, how much **can be withdrawn now** (Aave and Venus), and **its fee**. Aave's rate is read from its pool on BNB Chain; Venus's and Lista's come from their own APIs and are only for showing. Your balance always comes from the chain: if it can't be read you'll see "—", never $0.
 
 ## What could go wrong
 
-- **Losses:** loans could go bad, there could be bugs in Morpho, the vault or the network, price data could be wrong, the curator could make poor decisions, or USDC could lose its $1 value. Losses lower the value of everyone's shares.
-- **ETH's price:** ETH vaults earn in ETH. If ETH's price falls, what you have is worth fewer dollars, even when the vault earns.
-- **Waiting to withdraw:** the vaults lend most of their money out. If too many people withdraw at once, you may have to wait until borrowers repay or others deposit. Earn shows how much you can withdraw right now.
-- **Curators:** within the notice periods above, they can change what the vault lends against and its fees.
+- **Losses:** loans could go bad, there could be bugs in a market's contracts, price data could be wrong, a vault curator could make poor decisions, or a stablecoin could lose its $1 value.
+- **BNB's price moves:** BNB markets earn in BNB, so what you have can be worth fewer dollars even when it earns.
+- **Waiting:** markets lend most of their money out. If too many people withdraw at once, you may have to wait for borrowers to repay.
+- **Rates change** all the time, with what borrowers pay.
 
-Selling or earning crypto can mean you owe tax. This isn't financial advice.
+Orvyn isn't a bank, and Earn isn't a savings account. There's no deposit insurance. Aave, Venus and Lista (with its vault curators) run these markets, not Orvyn. Nothing here is financial advice.
 
-## Where the numbers come from
+## Contracts
 
-Your balance, and how much you can withdraw, come from the vault's network. If one can't be read, you'll see "—", never $0. ETH's dollar price comes from Binance. Rates, vault sizes, what the vaults lend against and "Earned so far" come from **Morpho's API**. To work out your earnings, Orvyn sends it your wallet's public address, but only if you have money in the vault. You can still withdraw if that API is down.
+| Market | Address on BNB Chain |
+|---|---|
+| Aave v3 Pool | `0x6807dc923806fE8Fd134338EABCA509979a7e0cB` |
+| Aave aBnbUSDT / aBnbUSDC / aBnbWBNB | `0xa9251ca9DE909CB71783723713B21E4233fbf1B1` / `0x00901a076785e0906d1028c7d6372d247bec7d61` / `0x9B00a09492a626678E5A3009982191586C444Df9` |
+| Venus vUSDT / vUSDC / vBNB | `0xfD5840Cd36d94D7229439859C0112a4185BC0255` / `0xecA88125a5ADbe82614ffC12D0DB554E2e2867C8` / `0xA07c5b74C9B40447a954e1466938b865b6BBea36` |
+| Lista: Gauntlet USDT Vault | `0x6d6783C146F2B0B2774C1725297f1845dc502525` |
+| Lista: Lista USDC Vault | `0x8a06ac91265dbebe6d4606f45b10993e9a571869` |
+| Lista: Gauntlet x Lista BNB Vault | `0x57134a64B7cD9F9eb72F8255A671F5Bf2fe3E2d0` |
+
+> [!NOTE]
+> Earn used to lend USDC and ETH on Base and Ethereum through Morpho vaults. Orvyn is on BNB Chain only now. If you still have money there, it's yours: withdraw it with the same wallet at [app.morpho.org](https://app.morpho.org).

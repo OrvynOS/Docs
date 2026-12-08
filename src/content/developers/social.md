@@ -133,7 +133,7 @@ Every new post gets a spam check (the same text again, many links or mentions, b
 | `GET /api/social/notifications?count=1` | Just `{ unread, messages }` (unread notifications and messages) |
 | `POST /api/social/notifications/read` `{ upTo? }` | Mark read, up to a notification id (or all) |
 
-Mention someone with `@alice`, `@alice.ai` or `@alice.eth` (up to 10 a post). A reply that also mentions its author notifies them once. You're never notified of your own actions, and a like, repost or follow notifies once however often it's undone and redone.
+Mention someone with `@alice`, `@alice.ai` or `@alice.bnb` (up to 10 a post). A reply that also mentions its author notifies them once. You're never notified of your own actions, and a like, repost or follow notifies once however often it's undone and redone.
 
 Lists come 30 at a time, newest first. Pass the last `next` value as `?before=` to get older ones.
 

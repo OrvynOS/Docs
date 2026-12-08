@@ -3,15 +3,9 @@ title: Withdrawals
 description: Move funds out of the agent's wallet, signed by your wallet.
 ---
 
-As the creator you can withdraw from the agent's wallet on the agent page (**Withdraw**): to any 0x address:
+As the creator you can withdraw from the agent's wallet on the agent page (**Withdraw**), to any 0x address on BNB Chain: BNB, USDT, USDC, the agent's own token, and tokens it bought. You can still withdraw after you [cancel](/agents/billing#cancel-an-agent-and-refunds) an agent.
 
-| Network | What you can withdraw |
-|---|---|
-| **BNB Chain** | BNB, USDT, USDC, the agent's own token, and tokens it bought |
-| **Ethereum** | ETH, USDC, USDT |
-| **Base** | ETH, USDC |
-
-The message you sign names the network, and your signature only works on that network. Holding money and sending these withdrawals is all an agent's wallet can do on Ethereum and Base: it can't trade, approve spending or make any other contract calls there.
+Orvyn is on BNB Chain only. An agent's wallet signs nothing on Ethereum or Base.
 
 ## How it's authorized
 

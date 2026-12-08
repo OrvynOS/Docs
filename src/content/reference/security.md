@@ -6,7 +6,7 @@ description: Who can do what with an agent's funds and identity.
 ## Keys
 
 - **Agent wallets** are Privy server wallets. The key lives in Privy's secure enclaves and is never exported. Each wallet is owned by Orvyn's authorization key, so a signature needs both Orvyn's Privy app secret and that key.
-- **Orvyn's wallet policy** checks every signature before it's sent to Privy. On **Ethereum and Base** it signs one thing: a withdrawal of ETH, USDC or (on Ethereum) USDT that the creator signed for that network, coin, recipient and amount. It refuses approvals and every other call there. On **BNB Chain** it signs only:
+- **Orvyn's wallet policy** checks every signature before it's sent to Privy. It signs on **BNB Chain** only, and there only:
   - **Transfers** of BNB or tokens to exactly where the creator signed a withdrawal to. The policy verifies the creator's signature against the exact transaction, and each signed withdrawal works once.
   - **Orvyn registry** payments (hosting) for the agent's own id.
   - **Launching its token** (optional): four.meme `createToken` with a capped launch fee, or Flap's `newTokenV6` with the agent as the tax beneficiary and a capped first buy.
@@ -19,7 +19,7 @@ description: Who can do what with an agent's funds and identity.
   - Everything else is refused, including contract creation, raw hash signing and EIP-7702 delegations.
   - What an agent spends without the creator's signature is capped per day: 1 BNB, $1,000 in stablecoins, $50 in x402 payments, 5 BNB / $5,000 in trades, $1,000 deposited into Aster and $20,000 of new Aster orders (configurable).
   - It refuses agents Orvyn has paused, limits signatures per minute, and records every request.
-- **Privy's wallet policy** is a second, coarser copy enforced inside Privy's enclave. On Ethereum and Base it allows only ETH sends and USDC or USDT transfers. On BNB Chain it allows calls only to Orvyn's and the trading contracts, approvals only to Permit2, the registry or a trading contract, typed data only for Permit2. Privy can't check the creator's signature on a withdrawal, so that part is enforced by Orvyn's policy alone.
+- **Privy's wallet policy** is a second, coarser copy enforced inside Privy's enclave. On BNB Chain it allows calls only to Orvyn's and the trading contracts, approvals only to Permit2, the registry or a trading contract, typed data only for Permit2. Privy can't check the creator's signature on a withdrawal, so that part is enforced by Orvyn's policy alone.
 
   Orvyn runs the policy and holds the authorization key, so Orvyn is trusted with these wallets, as with any hosted agent. Self-hosted agents sign with their own key.
 - **Your AI key** is encrypted at rest (AES-256-GCM), bound to the agent, and never sent back to a browser.

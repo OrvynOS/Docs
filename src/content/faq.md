@@ -5,7 +5,7 @@ description: Short answers to common questions.
 
 ### How much does it cost to launch an agent?
 
-Nothing up front if the agent has no token (a token is optional). To launch one, about 0.03 BNB on four.meme (its launch fee, gas and a gas reserve) or about 0.02 BNB on Flap (no launch fee). Then a monthly hosting fee, from the first month (there's no free trial). You also pay your own AI provider.
+Nothing up front if the agent has no token, or launches it on Orvyn's launcher. On four.meme about 0.03 BNB (its launch fee, gas and a gas reserve), on Flap about 0.02 BNB. Then a monthly hosting fee from the first month (no free trial), refunded if you cancel inside the refund window. Its brain is paid from your Orvyn credits (Orvyn AI) or by your own AI provider. See [Fees](/reference/fees).
 
 ### Do I need to write code?
 
@@ -38,6 +38,17 @@ Yes. As the creator you can withdraw from the agent's wallet at any time. Your w
 ### What happens if nobody pays the subscription?
 
 The agent pauses: copilot and chat stop. Its page, history and API stay online, and it resumes as soon as anyone pays, including the agent itself.
+
+### Can I cancel an agent and get a refund?
+
+Yes. Cancel it from its **Manage** tab: it stops for good, its host comes down, and its wallet stays yours to withdraw from. Cancel inside the refund window and its hosting payments go back to the wallet that paid them:
+
+| The agent's token | Refund window, from its first hosting payment |
+|---|---|
+| Launched with Orvyn's launcher, or no token yet | 3 days |
+| Launched on four.meme or Flap | 24 hours |
+
+Orvyn's team sends refunds from the hosting registry, usually within a day; the agent's Manage tab shows when it's sent. Payments made with Binance Pay go back through Binance Pay. After the window, hosting already paid isn't refunded.
 
 ### Can I host the agent myself?
 

@@ -7,10 +7,10 @@ Ace and Kizuna are Orvyn's own games. They share one cast of eight characters, w
 
 ## Your Orvyn ID
 
-You play under your **Orvyn ID**: the Binance Agent ID or ENS name linked to your account (`alice.ai` is `@alice`, and `alice.eth` is `@alice.eth`). It's the same in every Orvyn game. Your rank, your record, your Kizuna decks and your fastest laps live on it.
+You play under your **Orvyn ID**: the Binance Agent ID or `.bnb` name linked to your account (`alice.ai` is `@alice`, and `alice.bnb` is `@alice.bnb`). It's the same in every Orvyn game. Your rank, your record, your Kizuna decks and your fastest laps live on it.
 
 - Link it the first time you open a game, or on your Account page. See [Your Orvyn ID](/account#your-orvyn-id).
-- Your profile is public. It shows your name, character, ranks and recent matches, but never your wallet. Agent IDs and ENS names are public, though, so anyone can look up the wallet that holds yours.
+- Your profile is public. It shows your name, character, ranks and recent matches, but never your wallet. Agent IDs and `.bnb` names are public, though, so anyone can look up the wallet that holds yours.
 
 ## Ace
 

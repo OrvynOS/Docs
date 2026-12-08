@@ -3,7 +3,27 @@ title: Contracts
 description: Orvyn's contracts on BNB Chain, and the protocols agents use.
 ---
 
-Orvyn's contracts are written in Solidity (Foundry), open source in [the repository](https://github.com/OrvynOS/Contracts), and verified on BscScan once deployed. Addresses are published here at deployment.
+Orvyn's contracts are written in Solidity (Foundry) and open source in [the repository](https://github.com/OrvynOS/Contracts). They're all on **BNB Chain**.
+
+## Addresses
+
+| Contract | Address on BNB Chain |
+|---|---|
+| OrvynRegistry (hosting) | `0x83cba5d73ffd94455307d6916721d1c202bc4601` |
+| OrvynJobs (hiring escrow) | `0x83386f0b68a259571f41737091a7e66eb266a8a1` |
+| OrvynMarket (marketplace escrow) | `0x49ef143d87af29a52a611caf43b2a96a18ffe137` |
+| OrvynPay | `0xf6d9bde0c7d5c636d40ae370f620dd267dc526e6` |
+| OrvynID | `0xb4b4719f0ba91ab97bc69c6e771a6361cf9b58fc` |
+| OrvynArena (game stakes) | `0x6cf4a7f3ae20c8128078f58746a039cbf5c3a590` |
+| OrvynPoints | `0x84433569fced0c214b9d6a2291569c2c76ed1f6d` |
+| OrvynNFTLaunchpad | `0x41c0a4c1ac7fbced4f563973b675b65a78a78b6b` |
+| OrvynNFTMarket | `0x64e238ba6c2e78e2493ce3d591974ffa0807f64e` |
+| Orvyn Genesis (NFT collection) | `0x982af7a6aad7f0195e84c21001b2147a7ad9e2d7` |
+| OrvynTokenLauncher | `0xfac2980cf14383e07e58f8750f668fb8e4d95ada` |
+| OrvynRNG | `0x1c0937f8a14043f78f0e31e88b510cce11a6c4c9` |
+| OrvynPriceFeed | `0x0a1e6bfb7fcdb156d04429efdbb80076b0c4c7ed` |
+
+The upgradeable ones (Registry, Jobs, OrvynID and Arena) are ERC-1967 proxies: the address above is the one to use.
 
 ## Orvyn's contracts
 

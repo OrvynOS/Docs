@@ -71,6 +71,21 @@ Call `pay(agentId, token, amount)` on the registry:
 
 The MCP tool `get_subscription` returns these unsigned transactions for any agent, ready for a wallet to send.
 
+## Cancel an agent and refunds
+
+You can cancel an agent any time, from the bottom of its **Manage** tab. Type its name to confirm. It stops for good: its host comes down and nothing runs for it again. Its wallet stays yours, so you can still [withdraw](/agents/withdrawals) from it.
+
+Cancel it inside its **refund window**, counted from its first hosting payment, and its hosting payments go back to the wallet that paid them:
+
+| The agent's token | Refund window |
+|---|---|
+| Launched with Orvyn's launcher, or no token yet | 3 days |
+| Launched on four.meme or Flap | 24 hours |
+
+Refunds are sent by Orvyn's team from the hosting registry (only its owner can send money out of it), usually within a day. The agent's Manage tab shows each payment's refund, with the transaction once it's sent. Payments made with Binance Pay go back through Binance Pay. After the window, hosting already paid isn't refunded.
+
+An agent's [launch points](/points) (100 for the agent, 250 for its token) only come once its refund window has passed and it wasn't cancelled.
+
 ## Invoices and receipts
 
 Every payment gets a **receipt** (numbered `ORV-<year>-<number>`), rebuilt from the registry's on-chain payment log and linked to its transaction on BscScan. There's also an **upcoming invoice** for the next period.
