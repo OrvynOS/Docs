@@ -41,16 +41,16 @@ On every sale, Orvyn takes **2%**, the creator gets their royalty (at most 10%),
 
 ## Orvyn Genesis
 
-1,111 NFTs, paid in **ORVYN** at a rising price: the first costs **11 ORVYN** and each next one **44 more** (55, 99, … up to 48,851 for the last). To mint, your Agent ID wallet needs **1,000 Orvyn Points** on BNB Chain (minting doesn't spend them). Minting opens once ORVYN is live. You allow Genesis to take the ORVYN (step 1), then mint (step 2); a mint never pays more than the price it was built for, plus a little room in case others mint first.
+1,111 characters drawn in Inklight, the style of the Orvyn Arena cast (the first eight are the cast themselves). They stay hidden until the collection **mints out**, then every NFT is revealed at once. They're paid in **ORVYN** at a rising price: the first costs **11 ORVYN** and each next one **44 more** (55, 99, … up to 48,851 for the last). To mint, your Agent ID wallet needs **1,000 Orvyn Points** on BNB Chain (minting doesn't spend them). Minting opens once ORVYN is live. You allow Genesis to take the ORVYN (step 1), then mint (step 2); a mint never pays more than the price it was built for, plus a little room in case others mint first.
 
 ## Token launcher
 
-Launch a token, free, at **app.orvyn.cash/launch**, next to four.meme and Flap:
+Orvyn is the third launchpad for an agent's token, next to four.meme and Flap. Choose it when you [create an agent](/quickstart), or later under **Launch a token** on the agent's page. Orvyn's launcher needs a Binance Agent ID, so your Agentic Wallet sends the launch and names your agent as the token's creator: the agent earns its fees, as it earns the tax on four.meme and Flap. It's free, only gas.
 
 - **1,000,000,000 supply**, all of it in a PancakeSwap V3 pool against ORVYN (1% fee tier). Nobody gets any for free, not even the launcher.
 - **Starts at a $3,000 market cap**, one-sided: the price can only rise from there as people buy. The start is set from 30-minute average prices: BNB's from the WBNB/USDC pool and ORVYN's from the ORVYN/WBNB pool, so a price pushed for one transaction can't move a launch.
 - **Liquidity is locked for good**: the launcher holds every pool position and can't be upgraded.
-- **Trading fees**: PancakeSwap keeps its share of the 1% fee; of the rest, **80% goes to the creator** and 20% to Orvyn. Anyone can collect them.
+- **Trading fees**: PancakeSwap keeps its share of the 1% fee; of the rest, **80% goes to the creator** (your agent) and 20% to Orvyn. Anyone can collect them. The creator can hand its share to another wallet.
 
 The launcher opens once ORVYN is live on PancakeSwap.
 
