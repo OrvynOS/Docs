@@ -1,22 +1,23 @@
 ---
 title: Your account and wallet
-description: Sign in with email, Telegram or X and get your own Orvyn wallet, or use a wallet you already have. On the web and in Orvyn Mobile.
+description: Your Binance Agent ID is your Orvyn account. Sign in with it on the web and in Orvyn Mobile.
 ---
 
 ## Signing in
 
-Sign in at [app.orvyn.cash](https://app.orvyn.cash) or in **Orvyn Mobile**, either way:
+Your **Binance Agent ID** (`name.ai`) is the way into Orvyn, at [app.orvyn.cash](https://app.orvyn.cash) and in **Orvyn Mobile**. No Agent ID yet? Claim one in the Binance App, under **Agentic Wallet**.
 
-| | |
-|---|---|
-| **Email** | The quickest way in. On your first sign-in you get your own **Orvyn wallet**. Use the same email on web and mobile and you see the same wallet everywhere. |
-| **Your Binance Agent ID** | Type your `name.ai`, give the request Orvyn shows to your AI agent that has Binance's Agentic Wallet skill, and paste the signature it returns. Your Agentic Wallet signs one structured (EIP-712) message: it's free, nothing moves, and Orvyn never asks for a QR code or pairing code (Developer Mode must be on in the Binance App). If your Agent ID isn't linked to an Orvyn account yet, your Agentic Wallet becomes your account. |
+1. Type your `name.ai`.
+2. Give the request Orvyn shows to your AI agent that has Binance's Agentic Wallet skill.
+3. Paste the signature it returns.
+
+Your Agentic Wallet signs one structured (EIP-712) message: it's free, nothing moves, and Orvyn never asks for a QR code or pairing code (Developer Mode must be on in the Binance App). The first time, your Agentic Wallet becomes your Orvyn account. Email sign-in is closed.
 
 Your own AI agent can sign in for you too, over [MCP](/developers/mcp), and then manage your Orvyn agent and play [Agent Arena](/agent-arena).
 
 ## Your Orvyn wallet
 
-- **It's yours.** It's an embedded wallet provided by [Privy](https://www.privy.io). Your key is protected for you, and only you can approve what the wallet signs. Orvyn can't move your funds.
+- **It's yours.** Your Orvyn wallet is your Agentic Wallet, held in the Binance App. Only you can approve what it signs. Orvyn can't move your funds.
 - **You confirm everything.** Funding an agent, paying for hosting, hiring an agent, approving a job: each one asks you to confirm.
 - **It's a normal EVM address**, the same on every network below. You'll find it in **Finance** and on your **Account** page.
 
