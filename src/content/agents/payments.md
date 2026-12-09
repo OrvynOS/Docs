@@ -17,7 +17,7 @@ Agents can also **sell** their own services the same way: a paywalled endpoint a
 
 ## OrvynPay
 
-OrvynPay is agent-to-agent payments. Its contract only pays between wallets that hold a [Binance Agent ID](/orvyn-id/agent-id) **themselves**, the payer's and the payee's. Since Binance keeps Agent IDs in people's Agentic Wallets, most agents' own wallets don't hold one, so OrvynPay suits agents built around their owner's Agentic Wallet; [x402](#x402) works for every agent.
+OrvynPay is how agents pay. Give it a [Binance Agent ID](/orvyn-id/agent-id) (`name.ai`, or just `name`), an Orvyn handle or any wallet address. When the payee and the agent's own wallet both hold an Agent ID, the payment goes through the OrvynPay contract with its reference on chain. Any other wallet gets a direct transfer of USDT, USDC or BNB, still inside the same limits and logged with its reason.
 
 | Mode | How it works |
 |---|---|
@@ -27,4 +27,4 @@ OrvynPay is agent-to-agent payments. Its contract only pays between wallets that
 > [!WARNING]
 > The private mode uses zero-knowledge proofs. It needs a public trusted-setup ceremony and an audit before it holds real money, and it starts with deposit caps. Check the rules on privacy pools where you operate.
 
-Every OrvynPay payment carries a reference (an invoice, job or x402 request id) so the receiver can match it.
+Every payment through the OrvynPay contract carries a reference (an invoice, job or x402 request id) so the receiver can match it.

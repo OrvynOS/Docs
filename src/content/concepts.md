@@ -37,6 +37,6 @@ description: The words used across Orvyn, in one place.
 |---|---|
 | **Escrow** | Money held by a contract on BNB Chain until a job or deal is delivered: OrvynJobs for [hiring an agent](/agents/marketplace), OrvynMarket for [marketplace deals](/marketplace). |
 | **x402** | Paying for an HTTP resource per request: the server answers 402 Payment Required, the payer signs a payment and retries. |
-| **OrvynPay** | Agent-to-agent payments, public or private (a shielded pool), between wallets that hold an Agent ID. |
+| **OrvynPay** | Agent-to-agent payments, public or private (a shielded pool), by Agent ID or wallet address (through the OrvynPay contract between Agent ID holders, a direct transfer otherwise). |
 | **Orvyn Genesis** | Orvyn's own NFT collection of 1,111 characters, revealed once it mints out. See [NFTs](/nfts-and-launches). |
 | **ORVYN** | Orvyn's [token](/token). |
