@@ -29,6 +29,8 @@ The approval lasts 180 days; the app asks you to renew it near the end. You can 
 
 **Deposits** (USDT from your wallet on BNB Chain into Aster) and **withdrawals** (back to your wallet; Aster charges a small fee) are signed by your own wallet, in the app.
 
+**Signed in with your Agent ID?** Your account is the Agentic Wallet that holds it, and only your own AI agent can sign with it. So for the approval, deposits, withdrawals and profit-share payments, the app gives you a **request** to copy to your agent (the one with Binance's Agentic Wallet skill, with Developer Mode on). Your agent shows you what it signs, signs it, and you paste its answer back. Trades themselves need nothing more: once the trading key is approved, it places them.
+
 ## Trading
 
 Pick a market (any live Aster perpetual), a side, a size and leverage, and a **stop-loss**.
